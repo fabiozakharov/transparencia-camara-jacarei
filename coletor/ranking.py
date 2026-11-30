@@ -180,7 +180,7 @@ def calcular() -> dict:
         autores = [a for a in p["autores"] if a in contagem]
         if not autores:
             continue
-        cl = regras.classificar(chave, p.get("assunto", ""))
+        cl = regras.avaliar(chave, p.get("assunto", ""))
         docs = p.get("documentos") or []
         classificados.append({
             "projeto": chave, "assunto": p.get("assunto", ""), "autores": autores, **cl,

@@ -1,4 +1,7 @@
-"""Classificação dos projetos de vereadores para o ranking (regras do Fabio, 27/11/2026).
+"""Classificação dos projetos de vereadores para o ranking (regras do Fabio, 27 e 30/11/2026).
+
+Desde 30/11 a classe final sai de avaliar(): três eixos liberais (despesa, intervenção,
+regulação), descritos no fim deste arquivo. As regras abaixo dão o motivo e o ponto de partida.
 
 Negativos (−1):
   - repetem lei estadual ou federal (texto igual ou quase igual);
@@ -248,3 +251,120 @@ def classificar(chave: str, assunto: str) -> dict:
             return {"classe": classe, "motivo": motivo, "sugerido": False}
     grupo = next((g for g, rx in GRUPOS_A_DEFINIR if rx.search(assunto or "")), "Outros programas e políticas")
     return {"classe": "a definir", "motivo": grupo, "sugerido": False}
+
+
+# =============================================================================
+# Revisão de 30/11/2026: três eixos liberais (critério do Fabio)
+#   despesa      : o projeto aumenta (−1) ou reduz (+1) a despesa do poder público
+#   intervencao  : o Estado passa a fazer o que entes privados podem fazer (−1),
+#                  ou se retira, abre ao privado ou se limita às funções que só ele
+#                  exerce (segurança, transparência, acesso igual ao serviço público) (+1)
+#   regulacao    : mais regras sobre a vida e os negócios do jacareiense (−1), ou menos (+1)
+# Saldo dos três eixos: > 0 positivo, < 0 negativo, 0 neutro. O saldo, de −3 a +3,
+# fica no campo "saldo".
+# =============================================================================
+
+# decisões pendentes, aplicadas pela recomendação do Claude até o Fabio responder
+MANUAL.update({
+    "PLCL 001/2025": ("neutro", "Ajusta multa já existente por descarte de lixo", True),
+    "PLCL 001/2026": ("negativo", "Amplia a fiscalização estatal com provas de cidadãos", True),
+    "PLL 045/2026": ("negativo", "Exige contrapartida viária de novos empreendimentos", True),
+    "PLL 046/2025": ("negativo", "Cria programa de incentivo com gasto público (grafite)", True),
+    "PLL 056/2026": ("negativo", "Amplia rede pública contra violência doméstica", True),
+    "PLL 087/2025": ("positivo", "Liberdade de escolha da família (natimorto)", True),
+    "PLL 091/2025": ("neutro", "Diretrizes internas para uso de IA na prefeitura", True),
+    "PLL 097/2025": ("neutro", "Ajusta regra já existente de som nos ônibus", True),
+})
+
+RE_SELO = re.compile(r"selo|notifica[çc][ãa]o de cidadania", re.I)
+
+
+def _eixos_padrao(chave: str, motivo: str, assunto: str) -> tuple[int, int, int]:
+    m = motivo.lower()
+    if "ressarcimento" in m:
+        return (1, 0, 0)
+    if motivo.startswith("Honrarias"):
+        return (0, -1, 0) if RE_SELO.search(assunto) else (0, 0, 0)
+    if motivo.startswith("Utilidade"):
+        return (-1, 0, 0)
+    if "nome a rua" in m or "regra técnica" in m or "ajusta" in m or "diretrizes internas" in m:
+        return (0, 0, 0)
+    if any(x in m for x in ("data comemorativa", "calendário", "datas", "homenagem de data")):
+        return (0, -1, 0)
+    if any(x in m for x in ("público específico", "benefício", "gratuidade", "prioridade", "vaga", "exclusivo")):
+        return (-1, 0, -1)
+    if "fiscalização" in m:
+        return (-1, 0, -1)
+    if any(x in m for x in ("programa", "política", "campanha", "ação para", "ações educativas", "cadastro e política",
+                            "amplia estrutura", "amplia rede", "gasto público", "gasto sem utilidade")):
+        return (-1, -1, 0)
+    if any(x in m for x in ("regulação", "obrigação", "exame toxicológico", "intervenção nas escolas", "restringe",
+                            "contrapartida")):
+        return (0, 0, -1)
+    if any(x in m for x in ("repete lei", "competência", "prova em processo", "tema federal", "projeto repetido")):
+        return (0, 0, -1)
+    if "diminui imposto" in m:
+        return (0, 1, 1)
+    if any(x in m for x in ("susta", "menos burocracia", "revoga", "converte multas", "flexibiliza", "liberdade de escolha")):
+        return (0, 0, 1)
+    if any(x in m for x in ("abre", "iniciativa privada")):
+        return (0, 1, 0)
+    if any(x in m for x in ("transparência", "acesso a informação", "moralidade", "acessibilidade", "segurança",
+                            "informação")):
+        return (0, 1, 0)
+    return (0, 0, 0)
+
+
+# ajustes caso a caso sobre o padrão (despesa, intervencao, regulacao)
+EIXOS = {
+    # funções do Estado que trazem despesa nova: o gasto anula o ganho
+    "PLL 002/2026": (-1, 1, 0),   # QR Code em todos os postes
+    "PLL 043/2026": (-1, 1, 0),   # placas novas
+    "PLL 119/2025": (-1, 1, 0),   # contadores nos semáforos
+    "PLL 020/2025": (-1, 1, 0),   # câmeras em escolas e creches
+    "PLL 132/2025": (-1, 1, 0),   # câmeras em UMSF e UPA
+    "PLL 015/2026": (-1, 1, 0),   # monitoramento das vias rurais
+    "PLL 086/2025": (-1, 1, 0),   # PROERD
+    "PLL 102/2025": (-1, 1, 0),   # faixas de pedestre obrigatórias
+    "PLL 034/2025": (-1, 1, 0),   # braille e mapas táteis
+    "PLL 038/2026": (-1, 1, 0),   # cadastro de violência doméstica
+    "PLL 049/2026": (-1, 1, 0),   # painel de medicamentos
+    "PLL 034/2026": (-1, 1, 0),   # transmissão da TV Câmara
+    # segurança com participação privada, sem estrutura nova
+    "PLL 107/2025": (0, 1, 0),
+    "PLL 108/2025": (0, 1, 0),
+    # fomento estatal à economia: gasto e intervenção
+    "PLL 004/2026": (-1, -1, 0),
+    # abre a execução à iniciativa privada e tira regra
+    "PLL 016/2026": (0, 1, 1),
+    "PLL 083/2025": (0, 1, 1),
+    "PLL 137/2025": (0, 1, 0),
+    "PLL 038/2025": (0, 1, 0),
+    # transparência que limita o próprio Estado e tira regra do cidadão
+    "PLL 005/2026": (0, 1, 1),
+    # exame toxicológico: regra e intervenção na vida privada
+    "PLL 006/2025": (0, -1, -1),
+    # passa da competência e regula a iniciativa privada
+    "PLL 029/2025": (0, -1, -1),
+}
+
+MOTIVO_EIXOS = {
+    (-1, 1, 0): "Função do poder público, mas com despesa nova",
+}
+
+
+def avaliar(chave: str, assunto: str) -> dict:
+    cl = classificar(chave, assunto)
+    d, i, r = EIXOS.get(chave) or _eixos_padrao(chave, cl["motivo"], assunto or "")
+    saldo = d + i + r
+    classe = "positivo" if saldo > 0 else "negativo" if saldo < 0 else "neutro"
+    motivo = cl["motivo"]
+    if motivo.startswith("Honrarias"):
+        motivo = "Selo ou certificação concedida pelo poder público" if i < 0 else "Homenagem sem efeito sobre gasto ou regras"
+    elif motivo.startswith("Utilidade"):
+        motivo = "Habilita entidade a receber convênios e verbas públicas"
+    elif (d, i, r) in MOTIVO_EIXOS and cl["classe"] == "positivo":
+        motivo = f"{MOTIVO_EIXOS[(d, i, r)]} ({motivo})"
+    sugerido = cl["sugerido"] or cl["classe"] == "a definir" or classe != cl["classe"]
+    return {"classe": classe, "motivo": motivo, "sugerido": sugerido, "saldo": saldo,
+            "eixos": {"despesa": d, "intervencao": i, "regulacao": r}}

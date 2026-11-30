@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27",
+ "atualizado": "2026-11-30",
  "pesos": {
   "presenca": 0.1,
   "fiscalizacao": 0.2,
@@ -49,7 +49,7 @@
     },
     "projetos": {
      "nota": 2.8,
-     "detalhe": "1 positivo, 5 negativos e 0 a definir; 9 votos na boa posição e 17 na posição ruim"
+     "detalhe": "1 positivo, 5 negativos e 0 a definir; 8 votos na boa posição e 26 na posição ruim"
     },
     "indicacoes": {
      "nota": 10.0,
@@ -86,7 +86,7 @@
     },
     "projetos": {
      "nota": 1.8,
-     "detalhe": "1 positivo, 6 negativos e 2 a definir; 6 votos na boa posição e 20 na posição ruim"
+     "detalhe": "0 positivos, 7 negativos e 0 a definir; 5 votos na boa posição e 30 na posição ruim"
     },
     "indicacoes": {
      "nota": 10.0,
@@ -122,8 +122,8 @@
      "detalhe": "115 requerimentos e 1 pedidos de informação"
     },
     "projetos": {
-     "nota": 2.6,
-     "detalhe": "3 positivos, 5 negativos e 2 a definir; 5 votos na boa posição e 19 na posição ruim"
+     "nota": 2.3,
+     "detalhe": "2 positivos, 6 negativos e 0 a definir; 4 votos na boa posição e 28 na posição ruim"
     },
     "indicacoes": {
      "nota": 10.0,
@@ -159,8 +159,8 @@
      "detalhe": "36 requerimentos e 70 pedidos de informação"
     },
     "projetos": {
-     "nota": 2.2,
-     "detalhe": "0 positivos, 3 negativos e 0 a definir; 6 votos na boa posição e 21 na posição ruim"
+     "nota": 2.3,
+     "detalhe": "0 positivos, 3 negativos e 0 a definir; 5 votos na boa posição e 31 na posição ruim"
     },
     "indicacoes": {
      "nota": 7.2,
@@ -183,44 +183,9 @@
    "posicao": 4
   },
   {
-   "id": "rogerio-timoteo",
-   "nome": "Rogério Timóteo",
-   "nota": 5.8,
-   "criterios": {
-    "presenca": {
-     "nota": 10.0,
-     "detalhe": "39 de 39 sessões (100,0%)"
-    },
-    "fiscalizacao": {
-     "nota": 3.1,
-     "detalhe": "37 requerimentos e 0 pedidos de informação"
-    },
-    "projetos": {
-     "nota": 3.1,
-     "detalhe": "0 positivos, 2 negativos e 1 a definir; 2 votos na boa posição e 5 na posição ruim"
-    },
-    "indicacoes": {
-     "nota": 3.5,
-     "detalhe": "58 indicações"
-    },
-    "gastos": {
-     "nota": 8.9,
-     "detalhe": "R$ 5.725 (2026: R$ 5.725)"
-    },
-    "votacoes": {
-     "nota": 10.0,
-     "detalhe": "votou em 34 de 34 votações nominais"
-    }
-   },
-   "sem_dados": [
-    "emendas"
-   ],
-   "posicao": 5
-  },
-  {
    "id": "valmir",
    "nome": "Valmir do Parque Meia Lua",
-   "nota": 5.8,
+   "nota": 5.9,
    "criterios": {
     "presenca": {
      "nota": 8.7,
@@ -231,8 +196,8 @@
      "detalhe": "228 requerimentos e 8 pedidos de informação"
     },
     "projetos": {
-     "nota": 0.3,
-     "detalhe": "5 positivos, 15 negativos e 2 a definir; 4 votos na boa posição e 19 na posição ruim"
+     "nota": 1.2,
+     "detalhe": "4 positivos, 15 negativos e 0 a definir; 3 votos na boa posição e 27 na posição ruim"
     },
     "indicacoes": {
      "nota": 10.0,
@@ -255,46 +220,9 @@
    "posicao": 5
   },
   {
-   "id": "siufarne",
-   "nome": "Siufarne do Cidade Salvador",
-   "nota": 5.7,
-   "criterios": {
-    "presenca": {
-     "nota": 10.0,
-     "detalhe": "78 de 78 sessões (100,0%)"
-    },
-    "fiscalizacao": {
-     "nota": 3.3,
-     "detalhe": "79 requerimentos e 0 pedidos de informação"
-    },
-    "projetos": {
-     "nota": 1.6,
-     "detalhe": "4 positivos, 10 negativos e 0 a definir; 6 votos na boa posição e 19 na posição ruim"
-    },
-    "indicacoes": {
-     "nota": 9.4,
-     "detalhe": "314 indicações"
-    },
-    "gastos": {
-     "nota": 6.8,
-     "detalhe": "R$ 15.366 (2025: R$ 9.112, 2026: R$ 6.255)"
-    },
-    "votacoes": {
-     "nota": 9.8,
-     "detalhe": "votou em 82 de 84 votações nominais"
-    },
-    "emendas": {
-     "nota": 5.1,
-     "detalhe": "R$ 210.000 em destinos sem relevância ou sem justificativa"
-    }
-   },
-   "sem_dados": [],
-   "posicao": 7
-  },
-  {
    "id": "hernani-barreto",
    "nome": "Hernani Barreto",
-   "nota": 5.6,
+   "nota": 5.7,
    "criterios": {
     "presenca": {
      "nota": 10.0,
@@ -305,8 +233,8 @@
      "detalhe": "77 requerimentos e 3 pedidos de informação"
     },
     "projetos": {
-     "nota": 0.1,
-     "detalhe": "1 positivo, 5 negativos e 3 a definir; 4 votos na boa posição e 14 na posição ruim"
+     "nota": 0.7,
+     "detalhe": "1 positivo, 7 negativos e 0 a definir; 4 votos na boa posição e 18 na posição ruim"
     },
     "indicacoes": {
      "nota": 10.0,
@@ -326,12 +254,47 @@
     }
    },
    "sem_dados": [],
-   "posicao": 8
+   "posicao": 6
   },
   {
-   "id": "juex-almeida",
-   "nome": "Juex Almeida",
-   "nota": 5.5,
+   "id": "rogerio-timoteo",
+   "nome": "Rogério Timóteo",
+   "nota": 5.7,
+   "criterios": {
+    "presenca": {
+     "nota": 10.0,
+     "detalhe": "39 de 39 sessões (100,0%)"
+    },
+    "fiscalizacao": {
+     "nota": 3.1,
+     "detalhe": "37 requerimentos e 0 pedidos de informação"
+    },
+    "projetos": {
+     "nota": 2.7,
+     "detalhe": "0 positivos, 3 negativos e 0 a definir; 1 voto na boa posição e 9 na posição ruim"
+    },
+    "indicacoes": {
+     "nota": 3.5,
+     "detalhe": "58 indicações"
+    },
+    "gastos": {
+     "nota": 8.9,
+     "detalhe": "R$ 5.725 (2026: R$ 5.725)"
+    },
+    "votacoes": {
+     "nota": 10.0,
+     "detalhe": "votou em 34 de 34 votações nominais"
+    }
+   },
+   "sem_dados": [
+    "emendas"
+   ],
+   "posicao": 6
+  },
+  {
+   "id": "siufarne",
+   "nome": "Siufarne do Cidade Salvador",
+   "nota": 5.7,
    "criterios": {
     "presenca": {
      "nota": 10.0,
@@ -339,36 +302,36 @@
     },
     "fiscalizacao": {
      "nota": 3.3,
-     "detalhe": "70 requerimentos e 7 pedidos de informação"
+     "detalhe": "79 requerimentos e 0 pedidos de informação"
     },
     "projetos": {
-     "nota": 1.8,
-     "detalhe": "19 positivos, 24 negativos e 6 a definir; 4 votos na boa posição e 18 na posição ruim"
+     "nota": 1.5,
+     "detalhe": "1 positivo, 10 negativos e 0 a definir; 5 votos na boa posição e 29 na posição ruim"
     },
     "indicacoes": {
-     "nota": 10.0,
-     "detalhe": "664 indicações"
+     "nota": 9.4,
+     "detalhe": "314 indicações"
     },
     "gastos": {
-     "nota": 5.5,
-     "detalhe": "R$ 17.963 (2025: R$ 10.618, 2026: R$ 7.345)"
+     "nota": 6.8,
+     "detalhe": "R$ 15.366 (2025: R$ 9.112, 2026: R$ 6.255)"
     },
     "votacoes": {
-     "nota": 9.9,
-     "detalhe": "votou em 83 de 84 votações nominais"
+     "nota": 9.8,
+     "detalhe": "votou em 82 de 84 votações nominais"
     },
     "emendas": {
-     "nota": 4.3,
-     "detalhe": "R$ 262.000 em destinos sem relevância ou sem justificativa"
+     "nota": 5.1,
+     "detalhe": "R$ 210.000 em destinos sem relevância ou sem justificativa"
     }
    },
    "sem_dados": [],
-   "posicao": 9
+   "posicao": 6
   },
   {
    "id": "maria-amelia",
    "nome": "Maria Amélia",
-   "nota": 5.5,
+   "nota": 5.6,
    "criterios": {
     "presenca": {
      "nota": 7.5,
@@ -379,8 +342,8 @@
      "detalhe": "55 requerimentos e 0 pedidos de informação"
     },
     "projetos": {
-     "nota": 0.4,
-     "detalhe": "2 positivos, 13 negativos e 11 a definir; 5 votos na boa posição e 17 na posição ruim"
+     "nota": 0.8,
+     "detalhe": "2 positivos, 19 negativos e 0 a definir; 5 votos na boa posição e 22 na posição ruim"
     },
     "indicacoes": {
      "nota": 10.0,
@@ -405,7 +368,7 @@
   {
    "id": "daniel-mariano",
    "nome": "Daniel Mariano",
-   "nota": 5.1,
+   "nota": 5.3,
    "criterios": {
     "presenca": {
      "nota": 8.7,
@@ -416,8 +379,8 @@
      "detalhe": "130 requerimentos e 0 pedidos de informação"
     },
     "projetos": {
-     "nota": 0.0,
-     "detalhe": "3 positivos, 15 negativos e 5 a definir; 6 votos na boa posição e 19 na posição ruim"
+     "nota": 1.0,
+     "detalhe": "3 positivos, 16 negativos e 0 a definir; 5 votos na boa posição e 27 na posição ruim"
     },
     "indicacoes": {
      "nota": 5.5,
@@ -437,12 +400,49 @@
     }
    },
    "sem_dados": [],
-   "posicao": 11
+   "posicao": 10
+  },
+  {
+   "id": "juex-almeida",
+   "nome": "Juex Almeida",
+   "nota": 5.3,
+   "criterios": {
+    "presenca": {
+     "nota": 10.0,
+     "detalhe": "78 de 78 sessões (100,0%)"
+    },
+    "fiscalizacao": {
+     "nota": 3.3,
+     "detalhe": "70 requerimentos e 7 pedidos de informação"
+    },
+    "projetos": {
+     "nota": 1.0,
+     "detalhe": "16 positivos, 28 negativos e 0 a definir; 3 votos na boa posição e 27 na posição ruim"
+    },
+    "indicacoes": {
+     "nota": 10.0,
+     "detalhe": "664 indicações"
+    },
+    "gastos": {
+     "nota": 5.5,
+     "detalhe": "R$ 17.963 (2025: R$ 10.618, 2026: R$ 7.345)"
+    },
+    "votacoes": {
+     "nota": 9.9,
+     "detalhe": "votou em 83 de 84 votações nominais"
+    },
+    "emendas": {
+     "nota": 4.3,
+     "detalhe": "R$ 262.000 em destinos sem relevância ou sem justificativa"
+    }
+   },
+   "sem_dados": [],
+   "posicao": 10
   },
   {
    "id": "marcelo-dantas",
    "nome": "Marcelo Dantas",
-   "nota": 5.1,
+   "nota": 5.0,
    "criterios": {
     "presenca": {
      "nota": 10.0,
@@ -453,8 +453,8 @@
      "detalhe": "48 requerimentos e 4 pedidos de informação"
     },
     "projetos": {
-     "nota": 2.8,
-     "detalhe": "2 positivos, 3 negativos e 2 a definir; 6 votos na boa posição e 20 na posição ruim"
+     "nota": 2.7,
+     "detalhe": "1 positivo, 3 negativos e 0 a definir; 6 votos na boa posição e 30 na posição ruim"
     },
     "indicacoes": {
      "nota": 3.1,
@@ -474,12 +474,12 @@
     }
    },
    "sem_dados": [],
-   "posicao": 11
+   "posicao": 12
   },
   {
    "id": "paulinho-do-esporte",
    "nome": "Paulinho do Esporte",
-   "nota": 4.8,
+   "nota": 5.0,
    "criterios": {
     "presenca": {
      "nota": 10.0,
@@ -490,8 +490,8 @@
      "detalhe": "67 requerimentos e 0 pedidos de informação"
     },
     "projetos": {
-     "nota": 4.2,
-     "detalhe": "1 positivo, 11 negativos e 3 a definir; 20 votos na boa posição e 6 na posição ruim"
+     "nota": 4.8,
+     "detalhe": "1 positivo, 14 negativos e 0 a definir; 29 votos na boa posição e 5 na posição ruim"
     },
     "indicacoes": {
      "nota": 5.7,
@@ -511,12 +511,12 @@
     }
    },
    "sem_dados": [],
-   "posicao": 13
+   "posicao": 12
   },
   {
    "id": "paulinho-dos-condutores",
    "nome": "Paulinho dos Condutores",
-   "nota": 3.8,
+   "nota": 3.7,
    "criterios": {
     "presenca": {
      "nota": 10.0,
@@ -527,8 +527,8 @@
      "detalhe": "24 requerimentos e 8 pedidos de informação"
     },
     "projetos": {
-     "nota": 0.3,
-     "detalhe": "7 positivos, 19 negativos e 6 a definir; 6 votos na boa posição e 17 na posição ruim"
+     "nota": 0.0,
+     "detalhe": "5 positivos, 24 negativos e 0 a definir; 5 votos na boa posição e 27 na posição ruim"
     },
     "indicacoes": {
      "nota": 2.7,
@@ -556,9 +556,15 @@
    "autores": [
     "marcelo-dantas"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-03-13",
@@ -573,6 +579,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-15",
@@ -584,9 +596,15 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-04-17",
@@ -598,9 +616,15 @@
    "autores": [
     "hernani-barreto"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-02-04",
@@ -612,9 +636,15 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-05-12",
@@ -626,9 +656,15 @@
    "autores": [
     "daniel-mariano"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-04-07",
@@ -640,9 +676,15 @@
    "autores": [
     "netho-alves"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-06-11",
@@ -654,9 +696,15 @@
    "autores": [
     "marcelo-dantas"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-04-24",
@@ -668,9 +716,15 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-08-15",
@@ -682,9 +736,15 @@
    "autores": [
     "daniel-mariano"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-05-18",
@@ -696,10 +756,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Selo ou certificação concedida pelo poder público",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2025-09-03",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/09/PDL-06.2025-01_projeto-Juex-Dispõe-sobre-a-instituição-do-Selo-Empresa-do-Futuro.pdf"
@@ -710,9 +776,15 @@
    "autores": [
     "netho-alves"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-05-28",
@@ -724,9 +796,15 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-06-09",
@@ -738,9 +816,15 @@
    "autores": [
     "daniel-mariano"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-10-24",
@@ -752,10 +836,16 @@
    "autores": [
     "paulinho-do-esporte"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Selo ou certificação concedida pelo poder público",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-06-15",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/06/PDL-008.2026-01_projeto-PEsporte-Institui-o-Selo-Empresa-Amiga-do-Autista.pdf"
@@ -766,9 +856,15 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-11-19",
@@ -783,6 +879,12 @@
    "classe": "positivo",
    "motivo": "Susta outro ato",
    "sugerido": false,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2026-08-06",
@@ -794,9 +896,15 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-11-27",
@@ -808,9 +916,15 @@
    "autores": [
     "daniel-mariano"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-11-17",
@@ -822,9 +936,15 @@
    "autores": [
     "valmir"
    ],
-   "classe": "a definir",
-   "motivo": "Animais e meio ambiente",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Ajusta multa já existente por descarte de lixo",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei Complementar 132",
    "data": "2025-11-04",
@@ -836,10 +956,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "a definir",
-   "motivo": "Alteração de lei existente",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Amplia a fiscalização estatal com provas de cidadãos",
+   "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
+   "pontos_autor": -2,
    "norma": "Lei Complementar 133",
    "data": "2026-03-17",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/03/PLCL-001.2026-01_projeto-Juex-Altera-a-Lei-Complementar-nº-68.pdf"
@@ -853,6 +979,12 @@
    "classe": "positivo",
    "motivo": "Diminui imposto",
    "sugerido": false,
+   "saldo": 2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": "Lei 6766",
    "data": "2025-01-22",
@@ -867,6 +999,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-12",
@@ -881,6 +1019,12 @@
    "classe": "negativo",
    "motivo": "Cria obrigação ao cidadão (microchip em animais)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-01-24",
@@ -892,10 +1036,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "positivo",
-   "motivo": "Acesso a informação (QR Code nos postes para pedir reparo)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Acesso a informação (QR Code nos postes para pedir reparo))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2026-01-12",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/01/PLL-002.2026-01_projeto-PCondutores-Identificação-dos-postes-de-iluminação.pdf"
@@ -909,6 +1059,12 @@
    "classe": "positivo",
    "motivo": "Diminui imposto",
    "sugerido": false,
+   "saldo": 2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-01-31",
@@ -923,6 +1079,12 @@
    "classe": "negativo",
    "motivo": "Repete lei estadual (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-12",
@@ -937,6 +1099,12 @@
    "classe": "negativo",
    "motivo": "Restringe a liberdade de eventos",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-02-04",
@@ -948,10 +1116,16 @@
    "autores": [
     "netho-alves"
    ],
-   "classe": "positivo",
+   "classe": "negativo",
    "motivo": "Fomenta a economia local (artesanato)",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-14",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/01/PLL-004.2026-01_projeto-Netho-Programa-Fomento-Artesanato.pdf"
@@ -965,6 +1139,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6756",
    "data": "2025-02-05",
@@ -979,6 +1159,12 @@
    "classe": "positivo",
    "motivo": "Transparência: proíbe radar escondido e publica a localização dos radares",
    "sugerido": true,
+   "saldo": 2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2026-01-15",
@@ -993,6 +1179,12 @@
    "classe": "negativo",
    "motivo": "Exame toxicológico obrigatório: intervenção na liberdade",
    "sugerido": false,
+   "saldo": -2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-02-06",
@@ -1007,6 +1199,12 @@
    "classe": "negativo",
    "motivo": "Regulação desnecessária (visita de animais em hospitais)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-16",
@@ -1021,6 +1219,12 @@
    "classe": "negativo",
    "motivo": "Restringe a liberdade de eventos",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6729",
    "data": "2025-02-06",
@@ -1035,6 +1239,12 @@
    "classe": "negativo",
    "motivo": "Regulação exagerada (obriga entrega na portaria por motoboys)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-20",
@@ -1049,6 +1259,12 @@
    "classe": "negativo",
    "motivo": "Passa da competência do vereador (multa por uso de drogas, tema da Lei federal 11.343)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-02-11",
@@ -1063,6 +1279,12 @@
    "classe": "negativo",
    "motivo": "Amplia fiscalização estatal (radar de ruído)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-21",
@@ -1077,6 +1299,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6714",
    "data": "2025-02-11",
@@ -1091,6 +1319,12 @@
    "classe": "negativo",
    "motivo": "Projeto repetido (radar de ruído)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-22",
@@ -1105,6 +1339,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6798",
    "data": "2025-02-14",
@@ -1116,10 +1356,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-01-23",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/01/PLL-010.2026-01_projeto-Juex-Declara-de-utilidade-pública-a-Associação-Comunitária-e-Filantrópica-RJC.pdf"
@@ -1133,6 +1379,12 @@
    "classe": "negativo",
    "motivo": "Campanha com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6793",
    "data": "2025-02-14",
@@ -1147,6 +1399,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6837",
    "data": "2026-01-30",
@@ -1161,6 +1419,12 @@
    "classe": "negativo",
    "motivo": "Regulação exagerada (habitação de animais)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-02-14",
@@ -1172,10 +1436,16 @@
    "autores": [
     "jean-araujo"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Selo ou certificação concedida pelo poder público",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6847",
    "data": "2026-02-02",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/02/PLL-012.2026-01_projeto-Jean-Institui-no-Município-a-Notificação-de-Cidadania.pdf"
@@ -1189,6 +1459,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6771",
    "data": "2025-02-14",
@@ -1203,6 +1479,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-02-13",
@@ -1217,6 +1499,12 @@
    "classe": "positivo",
    "motivo": "Dá acesso a informação e segurança (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6716",
    "data": "2025-02-21",
@@ -1231,6 +1519,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-02-23",
@@ -1245,6 +1539,12 @@
    "classe": "positivo",
    "motivo": "Revoga exigência de prazo (menos burocracia)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-02-25",
@@ -1256,10 +1556,16 @@
    "autores": [
     "valmir"
    ],
-   "classe": "positivo",
-   "motivo": "Segurança (monitoramento das vias rurais)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Segurança (monitoramento das vias rurais))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2026-02-24",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/02/PLL-015.2026-01_projeto-Valmir-Monitoramento-integrado-das-Vias-Rurais.pdf"
@@ -1273,6 +1579,12 @@
    "classe": "negativo",
    "motivo": "Gasto sem utilidade (troca de nome da Guarda)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-02-25",
@@ -1287,6 +1599,12 @@
    "classe": "positivo",
    "motivo": "Flexibiliza regra e abre execução à iniciativa privada (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": 2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": "Lei 6843",
    "data": "2026-02-24",
@@ -1301,6 +1619,12 @@
    "classe": "negativo",
    "motivo": "Cria prioridade de vagas em programa público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6712",
    "data": "2025-02-25",
@@ -1312,10 +1636,16 @@
    "autores": [
     "paulinho-do-esporte"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-02-26",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/02/PLL-017.2026-01_projeto-PEsporte-Declara-de-utilidade-pública-ACORJ.pdf"
@@ -1329,6 +1659,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6853",
    "data": "2026-03-05",
@@ -1343,6 +1679,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6795",
    "data": "2025-02-27",
@@ -1354,10 +1696,16 @@
    "autores": [
     "paulinho-do-esporte"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-10",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/03/PLL-019.2026-01_projeto-PEsporte-Declara-de-utilidade-pública-Servos-de-Maria.pdf"
@@ -1368,10 +1716,16 @@
    "autores": [
     "jean-araujo"
    ],
-   "classe": "positivo",
-   "motivo": "Segurança (câmeras em escolas)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Segurança (câmeras em escolas))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2025-02-27",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/02/PLL-020.2025-01_-projeto-Jean-Câmera-de-video-monitoramento-em-escolas-e-creches-públicas.pdf"
@@ -1385,6 +1739,12 @@
    "classe": "positivo",
    "motivo": "Menos burocracia (aceita receita particular)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": "Lei 6840",
    "data": "2026-03-10",
@@ -1399,6 +1759,12 @@
    "classe": "positivo",
    "motivo": "Acesso a informação e denúncia",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6736",
    "data": "2025-03-27",
@@ -1413,6 +1779,12 @@
    "classe": "negativo",
    "motivo": "Regulação exagerada sobre serviços de saúde públicos e privados",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-19",
@@ -1427,6 +1799,12 @@
    "classe": "positivo",
    "motivo": "Gera transparência",
    "sugerido": false,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6741",
    "data": "2025-03-27",
@@ -1441,6 +1819,12 @@
    "classe": "negativo",
    "motivo": "Política vaga em pauta íntima da família (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-24",
@@ -1455,6 +1839,12 @@
    "classe": "negativo",
    "motivo": "Gasto público para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-24",
@@ -1469,6 +1859,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-26",
@@ -1483,6 +1879,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (Libras: Lei 10.436/2002 e Decreto 5.626/2005)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-04-07",
@@ -1497,6 +1899,12 @@
    "classe": "negativo",
    "motivo": "Programa para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-31",
@@ -1511,6 +1919,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6739",
    "data": "2025-04-11",
@@ -1525,6 +1939,12 @@
    "classe": "negativo",
    "motivo": "Regulação exagerada (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-03-31",
@@ -1539,6 +1959,12 @@
    "classe": "negativo",
    "motivo": "Passa da competência do vereador e cria obrigações à iniciativa privada (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-04-15",
@@ -1553,6 +1979,12 @@
    "classe": "negativo",
    "motivo": "Serviço exclusivo para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-04-02",
@@ -1567,6 +1999,12 @@
    "classe": "negativo",
    "motivo": "Intervenção nas escolas (hino obrigatório)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6773",
    "data": "2025-04-17",
@@ -1581,6 +2019,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (Libras: Lei 10.436/2002 e Decreto 5.626/2005)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-04-10",
@@ -1595,6 +2039,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (telemedicina: Lei 14.510/2022)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-04-17",
@@ -1609,6 +2059,12 @@
    "classe": "negativo",
    "motivo": "Trata de prova em processo, assunto de lei federal",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-04-14",
@@ -1623,6 +2079,12 @@
    "classe": "positivo",
    "motivo": "Segurança (crimes digitais)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6747",
    "data": "2025-04-17",
@@ -1637,6 +2099,12 @@
    "classe": "negativo",
    "motivo": "Política vaga com gasto",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-04-16",
@@ -1651,6 +2119,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-04-17",
@@ -1665,6 +2139,12 @@
    "classe": "positivo",
    "motivo": "Ressarcimento ao município (menos gasto público)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2026-04-24",
@@ -1676,10 +2156,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "positivo",
-   "motivo": "Gera acessibilidade (exemplo do Fabio)",
-   "sugerido": false,
-   "pontos_autor": 2,
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Gera acessibilidade (exemplo do Fabio))",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2025-04-17",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/04/PLL-034.2025-01_projeto-Juex-braille-e-mapas-táteis-em-pontos-embarque.pdf"
@@ -1690,10 +2176,16 @@
    "autores": [
     "siufarne"
    ],
-   "classe": "positivo",
-   "motivo": "Gera transparência",
-   "sugerido": false,
-   "pontos_autor": 2,
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Gera transparência)",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2026-04-29",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/04/PLL-034.2026-01_projeto-Siufarne-Transmissão-da-programação-da-TV-Câmara-De-Jacareí.pdf"
@@ -1704,10 +2196,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Selo ou certificação concedida pelo poder público",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2025-04-17",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/04/PLL-035.2025-01_projeto-Juex-institui-selo-empresa-do-futuro.pdf"
@@ -1721,6 +2219,12 @@
    "classe": "negativo",
    "motivo": "Prioridade de atendimento para categoria",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-05-06",
@@ -1735,6 +2239,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (dados pessoais: LGPD, Lei 13.709/2018)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-04-17",
@@ -1749,6 +2259,12 @@
    "classe": "negativo",
    "motivo": "Repete leis federal e estadual antifumo (Lei 9.294/1996 e Lei SP 13.541/2009)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-05-06",
@@ -1763,6 +2279,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6737",
    "data": "2025-04-22",
@@ -1777,6 +2299,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-05-06",
@@ -1791,6 +2319,12 @@
    "classe": "positivo",
    "motivo": "Regula e abre serviço à iniciativa privada (crematório de animais)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-04-24",
@@ -1802,10 +2336,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "positivo",
-   "motivo": "Informação e segurança (cadastro de violência doméstica)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Informação e segurança (cadastro de violência doméstica))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2026-05-06",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/05/PLL-038.2026-01_projeto-Juex-Institui-o-Cadastro-Único-de-Violência-Doméstica-CAVID.pdf"
@@ -1819,6 +2359,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6740",
    "data": "2025-04-25",
@@ -1833,6 +2379,12 @@
    "classe": "negativo",
    "motivo": "Regulação exagerada (obrigação sobre recolhimento de brinquedos)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-05-06",
@@ -1847,6 +2399,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-05-12",
@@ -1861,6 +2419,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-05-06",
@@ -1875,6 +2439,12 @@
    "classe": "negativo",
    "motivo": "Cria prioridade de atendimento e compete com lei federal (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6750",
    "data": "2025-05-12",
@@ -1889,6 +2459,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (prioridade a idosos: Estatuto da Pessoa Idosa)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-05-06",
@@ -1903,6 +2479,12 @@
    "classe": "negativo",
    "motivo": "Programa para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6800",
    "data": "2025-05-12",
@@ -1917,6 +2499,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-05-13",
@@ -1928,10 +2516,16 @@
    "autores": [
     "marcelo-dantas"
    ],
-   "classe": "positivo",
-   "motivo": "Acesso a informação (placas identificadas)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Acesso a informação (placas identificadas))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": "Lei 6856",
    "data": "2026-05-27",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/05/PLL-043.2026-01_projeto-Marcelo-Programa-Placa-Inteligente-Identificada.pdf"
@@ -1945,6 +2539,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6781",
    "data": "2025-05-19",
@@ -1959,6 +2559,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-05-28",
@@ -1973,6 +2579,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-05-19",
@@ -1984,10 +2596,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "a definir",
-   "motivo": "Trânsito e mobilidade",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Exige contrapartida viária de novos empreendimentos",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-06-09",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/06/PLL-045.2026-01_projeto-PCondutores-Institui-o-Projeto-Trânsito-Livre.pdf"
@@ -1998,10 +2616,16 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Outros programas e políticas",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Cria programa de incentivo com gasto público (grafite)",
+   "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6769",
    "data": "2025-05-19",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/05/PLL-046.2025-01_projeto-Amélia-MURO-LEGAL-valoriza-grafite-e-muralismo-em-jacareí.pdf"
@@ -2015,6 +2639,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-06-09",
@@ -2029,6 +2659,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6764",
    "data": "2025-05-21",
@@ -2043,6 +2679,12 @@
    "classe": "positivo",
    "motivo": "Converte multas em serviço comunitário (menos ônus ao cidadão)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2026-06-16",
@@ -2057,6 +2699,12 @@
    "classe": "negativo",
    "motivo": "Atividades alusivas a datas",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-05-21",
@@ -2071,6 +2719,12 @@
    "classe": "negativo",
    "motivo": "Projeto repetido (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-06-18",
@@ -2085,6 +2739,12 @@
    "classe": "positivo",
    "motivo": "Segurança (crime organizado)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-05-21",
@@ -2096,10 +2756,16 @@
    "autores": [
     "jean-araujo"
    ],
-   "classe": "positivo",
-   "motivo": "Gera transparência",
-   "sugerido": false,
-   "pontos_autor": 2,
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Gera transparência)",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2026-06-23",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/06/PLL-049.2026-01_projeto-Jean-Painel-Municipal-de-Consulta-de-Medicamentos-e-Insumos.pdf"
@@ -2113,6 +2779,12 @@
    "classe": "positivo",
    "motivo": "Acesso a informação (vacinas)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-05-21",
@@ -2127,6 +2799,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-06-24",
@@ -2141,6 +2819,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-05-21",
@@ -2155,6 +2839,12 @@
    "classe": "negativo",
    "motivo": "Projeto repetido (exemplo do Fabio)",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-06-26",
@@ -2169,6 +2859,12 @@
    "classe": "positivo",
    "motivo": "Moralidade: veda homenagem a condenados",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6760",
    "data": "2025-05-21",
@@ -2183,6 +2879,12 @@
    "classe": "negativo",
    "motivo": "Programa para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-06-26",
@@ -2197,6 +2899,12 @@
    "classe": "positivo",
    "motivo": "Moralidade: veda homenagem a condenados",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-05-21",
@@ -2211,6 +2919,12 @@
    "classe": "negativo",
    "motivo": "Atendimento exclusivo para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-07-02",
@@ -2225,6 +2939,12 @@
    "classe": "positivo",
    "motivo": "Moralidade: veda homenagem a condenados",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-05-21",
@@ -2239,6 +2959,12 @@
    "classe": "negativo",
    "motivo": "Cria gratuidades e compete com lei federal",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-04",
@@ -2253,6 +2979,12 @@
    "classe": "positivo",
    "motivo": "Moralidade: veda homenagem a condenados",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-05-21",
@@ -2267,6 +2999,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-08-04",
@@ -2281,6 +3019,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-05-23",
@@ -2292,10 +3036,16 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Alteração de lei existente",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Amplia rede pública contra violência doméstica",
+   "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-06",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLL-056.2026-01_projeto-Amélia-Altera-a-redação-da-Lei-nº-6.833.pdf"
@@ -2309,6 +3059,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6772",
    "data": "2025-05-27",
@@ -2320,10 +3076,16 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-06",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLL-057.2026-01_projeto-Amélia-Reconhece-como-de-interesse-público....pdf"
@@ -2337,6 +3099,12 @@
    "classe": "negativo",
    "motivo": "Cria obrigação e benefício específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6749",
    "data": "2025-05-30",
@@ -2348,10 +3116,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Selo ou certificação concedida pelo poder público",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-10",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLL-058.2026-01_projeto-PCondutores-altera-lei-6450-selo-empresa-a....pdf"
@@ -2365,6 +3139,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6751",
    "data": "2025-05-30",
@@ -2379,6 +3159,12 @@
    "classe": "negativo",
    "motivo": "Mexe em data do calendário oficial (Arraiá do Milho)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-12",
@@ -2393,6 +3179,12 @@
    "classe": "positivo",
    "motivo": "Regras de moralidade para nomeação de agentes públicos",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6768",
    "data": "2025-06-03",
@@ -2407,6 +3199,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa (Dia dos Protetores dos Animais)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-12",
@@ -2418,10 +3216,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6752",
    "data": "2025-06-05",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/06/PLL-061.2025-01_projeto-PCondutores-declara-de-utilidade-pública-Associação-Parque-Sto-Antônio.pdf"
@@ -2435,6 +3239,12 @@
    "classe": "negativo",
    "motivo": "Amplia homenagem de data comemorativa (Dia do Motorista)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-08-24",
@@ -2449,6 +3259,12 @@
    "classe": "neutro",
    "motivo": "Regra técnica de pagamento de dívidas judiciais (RPV até 110 VRMs)",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6753",
    "data": "2025-06-05",
@@ -2463,6 +3279,12 @@
    "classe": "positivo",
    "motivo": "Flexibiliza regra: permite transferir a permissão de feirante",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2026-08-28",
@@ -2477,6 +3299,12 @@
    "classe": "positivo",
    "motivo": "Gera acessibilidade",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-06-05",
@@ -2491,6 +3319,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-08-31",
@@ -2505,6 +3339,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6762",
    "data": "2025-06-09",
@@ -2519,6 +3359,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-09-01",
@@ -2533,6 +3379,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-06-17",
@@ -2544,10 +3396,16 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-09-17",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/09/PLL-065.2026-01_projeto-Amélia-Utilidade-Pública-Instituto-Transfo....pdf"
@@ -2561,6 +3419,12 @@
    "classe": "negativo",
    "motivo": "Política vaga e tema de lei federal",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-06-17",
@@ -2575,6 +3439,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-09-18",
@@ -2589,6 +3459,12 @@
    "classe": "positivo",
    "motivo": "Acesso a informação (agendamento de consultas)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-06-17",
@@ -2603,6 +3479,12 @@
    "classe": "negativo",
    "motivo": "Amplia programa público (Agente de Trânsito Mirim)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-09-25",
@@ -2617,6 +3499,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6786",
    "data": "2025-06-17",
@@ -2628,10 +3516,16 @@
    "autores": [
     "rogerio-timoteo"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2026-09-25",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/09/PLL-068.2026-01_projeto-Rogério-Utilidade-Pública-Anjos-sem-Asas.pdf"
@@ -2645,6 +3539,12 @@
    "classe": "negativo",
    "motivo": "Regulação de eventos privados",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6761",
    "data": "2025-06-17",
@@ -2659,6 +3559,12 @@
    "classe": "negativo",
    "motivo": "Cria benefício para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-10-07",
@@ -2673,6 +3579,12 @@
    "classe": "positivo",
    "motivo": "Gera transparência",
    "sugerido": false,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-06-27",
@@ -2687,6 +3599,12 @@
    "classe": "negativo",
    "motivo": "Programa educativo com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-10-15",
@@ -2701,6 +3619,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-06-27",
@@ -2715,6 +3639,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-10-16",
@@ -2729,6 +3659,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-06-30",
@@ -2743,6 +3679,12 @@
    "classe": "positivo",
    "motivo": "Acesso a informação (compartilhamento de dados)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2026-10-16",
@@ -2757,6 +3699,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6758",
    "data": "2025-07-01",
@@ -2771,6 +3719,12 @@
    "classe": "negativo",
    "motivo": "Cria benefício com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-03",
@@ -2785,6 +3739,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6757",
    "data": "2025-07-02",
@@ -2799,6 +3759,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-11-03",
@@ -2815,6 +3781,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-07-16",
@@ -2829,6 +3801,12 @@
    "classe": "negativo",
    "motivo": "Projeto repetido (política de mobilidade)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-04",
@@ -2843,6 +3821,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6777",
    "data": "2025-07-29",
@@ -2857,6 +3841,12 @@
    "classe": "negativo",
    "motivo": "Ação para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-11",
@@ -2873,6 +3863,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (alienação parental: Lei 12.318/2010)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-07-29",
@@ -2887,6 +3883,12 @@
    "classe": "negativo",
    "motivo": "Obrigação à iniciativa privada",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-13",
@@ -2901,6 +3903,12 @@
    "classe": "positivo",
    "motivo": "Gera transparência",
    "sugerido": false,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-07-30",
@@ -2915,6 +3923,12 @@
    "classe": "negativo",
    "motivo": "Programa para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-13",
@@ -2929,6 +3943,12 @@
    "classe": "positivo",
    "motivo": "Segurança nas escolas",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6782",
    "data": "2025-07-30",
@@ -2943,6 +3963,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa (festa no calendário oficial)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-18",
@@ -2958,6 +3984,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-07-30",
@@ -2972,6 +4004,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2026-11-24",
@@ -2986,6 +4024,12 @@
    "classe": "negativo",
    "motivo": "Gasto público obrigatório",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-07-31",
@@ -3000,6 +4044,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2026-11-26",
@@ -3014,6 +4064,12 @@
    "classe": "negativo",
    "motivo": "Programa vago",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-05",
@@ -3028,6 +4084,12 @@
    "classe": "positivo",
    "motivo": "Flexibiliza regra e fomenta economia local (venda de alimentos)",
    "sugerido": true,
+   "saldo": 2,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-08-08",
@@ -3042,6 +4104,12 @@
    "classe": "negativo",
    "motivo": "Gratuidade para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6759",
    "data": "2025-08-08",
@@ -3053,10 +4121,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6763",
    "data": "2025-08-08",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/08/PLL-085.2025-01_projeto-PCondutores-declara-de-utilidade-pública-a....pdf"
@@ -3067,10 +4141,16 @@
    "autores": [
     "juex-almeida"
    ],
-   "classe": "positivo",
-   "motivo": "Segurança (PROERD)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Segurança (PROERD))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2025-08-14",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/08/PLL-086.2025-01_projeto-Juex-Programa-Educacional-de-Resistência-as-Drogas-e-à-Violência-PROERD.pdf"
@@ -3081,10 +4161,16 @@
    "autores": [
     "jean-araujo"
    ],
-   "classe": "a definir",
-   "motivo": "Outros programas e políticas",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "positivo",
+   "motivo": "Liberdade de escolha da família (natimorto)",
+   "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
+   "pontos_autor": 2,
    "norma": "Lei 6780",
    "data": "2025-08-15",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/08/PLL-087.2025-01_projeto-Jean-dignidade-sepultamento-natimortos.pdf"
@@ -3098,6 +4184,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-15",
@@ -3112,6 +4204,12 @@
    "classe": "negativo",
    "motivo": "Mexe em evento do calendário oficial (FLIJ)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6790",
    "data": "2025-08-15",
@@ -3126,6 +4224,12 @@
    "classe": "negativo",
    "motivo": "Política para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6788",
    "data": "2025-08-18",
@@ -3137,9 +4241,15 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "a definir",
-   "motivo": "Outros programas e políticas",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Diretrizes internas para uso de IA na prefeitura",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": "Lei 6807",
    "data": "2025-08-18",
@@ -3154,6 +4264,12 @@
    "classe": "negativo",
    "motivo": "Gasto público (regime 24h)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-19",
@@ -3168,6 +4284,12 @@
    "classe": "positivo",
    "motivo": "Menos burocracia (aceitação de receitas)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 1
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-08-19",
@@ -3182,6 +4304,12 @@
    "classe": "negativo",
    "motivo": "Amplia estrutura e gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-19",
@@ -3196,6 +4324,12 @@
    "classe": "positivo",
    "motivo": "Acesso a informação (documento de medicamentos)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-08-19",
@@ -3212,6 +4346,12 @@
    "classe": "negativo",
    "motivo": "Política vaga",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-20",
@@ -3223,9 +4363,15 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Alteração de lei existente",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Ajusta regra já existente de som nos ônibus",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-08-25",
@@ -3240,6 +4386,12 @@
    "classe": "negativo",
    "motivo": "Obrigação à iniciativa privada (carrinhos adaptados)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6787",
    "data": "2025-08-26",
@@ -3254,6 +4406,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-26",
@@ -3275,6 +4433,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa (Insanos Moto Clube no calendário)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-28",
@@ -3290,6 +4454,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-28",
@@ -3301,10 +4471,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "positivo",
-   "motivo": "Segurança viária (faixa de pedestre)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Segurança viária (faixa de pedestre))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2025-08-29",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/08/PLL-102.2025-01_projeto-PCondutores-Dispõe-sobre-a-obrigatoriedade-de-implantação-de-faixa-de-pedestre.pdf"
@@ -3318,6 +4494,12 @@
    "classe": "negativo",
    "motivo": "Amplia fiscalização estatal (decibelímetro)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-29",
@@ -3332,6 +4514,12 @@
    "classe": "negativo",
    "motivo": "Prioridade de atendimento para categoria",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-09-03",
@@ -3346,6 +4534,12 @@
    "classe": "positivo",
    "motivo": "Segurança (vandalismo)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-09-03",
@@ -3360,6 +4554,12 @@
    "classe": "positivo",
    "motivo": "Segurança com participação privada (vizinhança solidária)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-09-03",
@@ -3374,6 +4574,12 @@
    "classe": "positivo",
    "motivo": "Segurança com participação privada (videomonitoramento)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": "Lei 6810",
    "data": "2025-09-03",
@@ -3385,10 +4591,16 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6789",
    "data": "2025-09-04",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/09/PLL-110.2025-01_projeto-Amélia-Declara-de-utilidade-pública-o-Instituto-Desportivo-MINNA.pdf"
@@ -3402,6 +4614,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6801",
    "data": "2025-09-05",
@@ -3413,10 +4631,16 @@
    "autores": [
     "daniel-mariano"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6783",
    "data": "2025-09-05",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/10/PLL-112.2025-01_projeto-Daniel-Declara-de-utilidade-pública-Vira-Lata-Vira-Vida.pdf"
@@ -3430,6 +4654,12 @@
    "classe": "negativo",
    "motivo": "Política para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6784",
    "data": "2025-09-16",
@@ -3441,10 +4671,16 @@
    "autores": [
     "maria-amelia"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6806",
    "data": "2025-10-02",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/11/PLL-115.2025-01_projeto-Amélia-declara-de-utilidade-pública-a-Missão-Kairós.pdf"
@@ -3455,10 +4691,16 @@
    "autores": [
     "hernani-barreto"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": "Lei 6799",
    "data": "2025-10-06",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/10/PLL-116.2025-01_projeto-Hernani-Utilidade-Pública-Zabia-Esporte-Clube.pdf"
@@ -3469,10 +4711,16 @@
    "autores": [
     "hernani-barreto"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2025-10-06",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/10/PLL-117.2025-01_projeto-Hernani-Utilidade-Pública-Radar-Companhia-de-Dança.pdf"
@@ -3486,6 +4734,12 @@
    "classe": "negativo",
    "motivo": "Regulação exagerada (exige exames cardiológicos em academias)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-10-06",
@@ -3497,10 +4751,16 @@
    "autores": [
     "siufarne"
    ],
-   "classe": "positivo",
-   "motivo": "Informação e segurança (contador nos semáforos)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Informação e segurança (contador nos semáforos))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2025-10-07",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/10/PLL-119.2025-1_projeto-Siufarne-Instalação-de-condutores-numéricos-nos-semáforos.pdf"
@@ -3514,6 +4774,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-10-08",
@@ -3528,6 +4794,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-10-13",
@@ -3542,6 +4814,12 @@
    "classe": "negativo",
    "motivo": "Cria cadastro e política pública com gasto",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-10-14",
@@ -3557,6 +4835,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": "Lei 6811",
    "data": "2025-10-14",
@@ -3571,6 +4855,12 @@
    "classe": "negativo",
    "motivo": "Ações educativas com servidores (gasto, política vaga)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-10-17",
@@ -3585,6 +4875,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-10-17",
@@ -3599,6 +4895,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-11-04",
@@ -3613,6 +4915,12 @@
    "classe": "negativo",
    "motivo": "Programa para público específico",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-11-10",
@@ -3627,6 +4935,12 @@
    "classe": "negativo",
    "motivo": "Projeto repetido (altas habilidades)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-11-11",
@@ -3641,6 +4955,12 @@
    "classe": "negativo",
    "motivo": "Garantia de vaga (prioridade)",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": "Lei 6808",
    "data": "2025-11-13",
@@ -3652,10 +4972,16 @@
    "autores": [
     "siufarne"
    ],
-   "classe": "positivo",
-   "motivo": "Segurança (câmeras em UMSF e UPA)",
+   "classe": "neutro",
+   "motivo": "Função do poder público, mas com despesa nova (Segurança (câmeras em UMSF e UPA))",
    "sugerido": true,
-   "pontos_autor": 2,
+   "saldo": 0,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 1,
+    "regulacao": 0
+   },
+   "pontos_autor": 0,
    "norma": null,
    "data": "2025-11-13",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/11/PLL-132.2025-01_projeto-Siufarne-câmeras-nas-UMSFs-e-UPAs.pdf"
@@ -3669,6 +4995,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-11-19",
@@ -3683,6 +5015,12 @@
    "classe": "negativo",
    "motivo": "Repete lei federal (ozonioterapia: Lei 14.648/2023)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-11-19",
@@ -3697,6 +5035,12 @@
    "classe": "negativo",
    "motivo": "Cria data comemorativa",
    "sugerido": false,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-11-26",
@@ -3708,9 +5052,15 @@
    "autores": [
     "valmir"
    ],
-   "classe": "a definir",
-   "motivo": "Honrarias (títulos, medalhas, selos, prêmios)",
-   "sugerido": false,
+   "classe": "neutro",
+   "motivo": "Homenagem sem efeito sobre gasto ou regras",
+   "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-11-26",
@@ -3725,6 +5075,12 @@
    "classe": "positivo",
    "motivo": "Regulamenta e abre serviço privado (mototáxi)",
    "sugerido": true,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-11-27",
@@ -3736,10 +5092,16 @@
    "autores": [
     "paulinho-dos-condutores"
    ],
-   "classe": "a definir",
-   "motivo": "Utilidade pública",
-   "sugerido": false,
-   "pontos_autor": 0,
+   "classe": "negativo",
+   "motivo": "Habilita entidade a receber convênios e verbas públicas",
+   "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": 0,
+    "regulacao": 0
+   },
+   "pontos_autor": -2,
    "norma": null,
    "data": "2025-11-28",
    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/11/PLL-138.2025-01_projeto-PCondutores-Declara-de-utilidade-pública-a-Associação-Remar-do-Brasil.pdf"
@@ -3753,6 +5115,12 @@
    "classe": "neutro",
    "motivo": "Dá nome a rua, praça ou viela que só tinha número ou letra",
    "sugerido": true,
+   "saldo": 0,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": 0
+   },
    "pontos_autor": 0,
    "norma": null,
    "data": "2025-12-02",
@@ -3767,6 +5135,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-12-02",
@@ -3781,6 +5155,12 @@
    "classe": "negativo",
    "motivo": "Programa com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-12-03",
@@ -3795,6 +5175,12 @@
    "classe": "positivo",
    "motivo": "Gera transparência",
    "sugerido": false,
+   "saldo": 1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 1,
+    "regulacao": 0
+   },
    "pontos_autor": 2,
    "norma": null,
    "data": "2025-12-10",
@@ -3809,6 +5195,12 @@
    "classe": "negativo",
    "motivo": "Programa vago com gasto público",
    "sugerido": true,
+   "saldo": -2,
+   "eixos": {
+    "despesa": -1,
+    "intervencao": -1,
+    "regulacao": 0
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-12-10",
@@ -3823,6 +5215,12 @@
    "classe": "negativo",
    "motivo": "Obrigação à concessionária de energia, tema federal",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-12-16",
@@ -3837,6 +5235,12 @@
    "classe": "negativo",
    "motivo": "Restringe liberdade (porte de armas)",
    "sugerido": true,
+   "saldo": -1,
+   "eixos": {
+    "despesa": 0,
+    "intervencao": 0,
+    "regulacao": -1
+   },
    "pontos_autor": -2,
    "norma": null,
    "data": "2025-08-28",
