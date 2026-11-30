@@ -1,29 +1,29 @@
-name: Sondagem de fontes de custo
+name: Coleta de custos (teste no branch)
 
 on:
   push:
     branches: ["claude/**"]
-    paths: ["coletor/sondar_custos.py", ".github/workflows/sondar.yml"]
+    paths: ["coletor/custos.py", ".github/workflows/sondar.yml"]
   workflow_dispatch: {}
 
 permissions:
   contents: write
 
 jobs:
-  sondar:
+  custos:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests tableauscraper pandas playwright && python -m playwright install --with-deps chromium
-      - run: python coletor/sondar_custos.py
-      - name: Salvar sondagem no branch
+      - run: pip install requests playwright && python -m playwright install --with-deps chromium
+      - run: python coletor/custos.py
+      - name: Salvar no branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sondagem
-          git commit -m "Sondagem de fontes de custo" || exit 0
+          git add dados/custos.json
+          git commit -m "Custos da Câmara coletados" || exit 0
           git push
