@@ -298,6 +298,25 @@ def main() -> int:
     except Exception as erro:
         erros.append(f"emendas: {erro}")
     try:
+        import pauta as pt
+
+        pauta, meta["pauta"] = pt.coletar_pauta()
+        salvar("pauta.json", pauta)
+    except Exception as erro:
+        erros.append(f"pauta: {erro}")
+    try:
+        import extras as ex
+
+        for nome, funcao in (("audiencias", ex.coletar_audiencias), ("noticias", ex.coletar_noticias),
+                             ("licitacoes", ex.coletar_licitacoes)):
+            try:
+                dados, meta[nome] = funcao()
+                salvar(f"{nome}.json", dados)
+            except Exception as erro:
+                erros.append(f"{nome}: {erro}")
+    except Exception as erro:
+        erros.append(f"extras: {erro}")
+    try:
         import ranking
 
         salvar("ranking.json", ranking.calcular())
@@ -306,7 +325,7 @@ def main() -> int:
     meta["erros"] = erros
     salvar("coleta.json", meta)
     print(json.dumps(meta, ensure_ascii=False, indent=1)[:3000])
-    return 1 if len(erros) >= 4 else 0
+    return 1 if len(erros) >= 5 else 0
 
 
 if __name__ == "__main__":
