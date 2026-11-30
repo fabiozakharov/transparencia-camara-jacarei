@@ -22,7 +22,7 @@
   "presenca": "100% de presença = 10. Cada ponto percentual abaixo tira 0,5.",
   "fiscalizacao": "Requerimentos e pedidos de informação por sessão no cargo. Quem mais fez = 10.",
   "projetos": "Projetos que cortam impostos ou burocracia, dão transparência, sustam atos ou cortam benefícios políticos somam; os que repetem lei estadual ou federal, regulam demais, criam datas comemorativas, aumentam salários políticos ou impostos descontam. Autor e coautores levam em dobro; quem vota SIM leva os pontos do projeto, e quem vota NÃO leva o inverso. Saldo zero = 5.",
-  "indicacoes": "Indicações por sessão no cargo, com teto: chegar à mediana da Câmara já vale 10.",
+  "indicacoes": "Indicações por sessão no cargo, com teto: chegar à mediana da Câmara já vale 10. Pedidos de serviço (tapa-buraco, poda, manutenção), cobranças e sugestões de economia contam a favor. Cada indicação que pede ao poder público uma estrutura, cargo, programa ou evento novo tira 1 ponto.",
   "gastos": "Gastos de gabinete por sessão no cargo. Quem gastou menos = 10, quem gastou mais = 0.",
   "votacoes": "Parte dos boletins de votação nominal em que votou SIM ou NÃO. Abstenção ou ausência = zero.",
   "emendas": "Média dos pontos por real destinado: saúde, educação e segurança 10; assistência social, obras e meio ambiente 6; cultura 3; entidades esportivas, escolas de samba, festas e destinos sem justificativa −5."
@@ -479,7 +479,7 @@
   {
    "id": "paulinho-do-esporte",
    "nome": "Paulinho do Esporte",
-   "nota": 5.0,
+   "nota": 4.9,
    "criterios": {
     "presenca": {
      "nota": 10.0,
@@ -494,8 +494,8 @@
      "detalhe": "1 positivo, 14 negativos e 0 a definir; 29 votos na boa posição e 5 na posição ruim"
     },
     "indicacoes": {
-     "nota": 5.7,
-     "detalhe": "189 indicações"
+     "nota": 4.7,
+     "detalhe": "189 indicações (1 pede mais Estado: −1)"
     },
     "gastos": {
      "nota": 0.8,
@@ -511,7 +511,7 @@
     }
    },
    "sem_dados": [],
-   "posicao": 12
+   "posicao": 13
   },
   {
    "id": "paulinho-dos-condutores",
@@ -7440,6 +7440,15 @@
     "valor": 5000.0,
     "faixa": "Sem relevância ou sem justificativa",
     "exercicio": "LOA 2026"
+   }
+  ]
+ },
+ "indicacoes_negativas": {
+  "paulinho-do-esporte": [
+   {
+    "indicacao": "Diretoria de Futebol Amador (nov/2026)",
+    "motivo": "Pede uma diretoria nova na Secretaria de Esportes, com cargos e despesa, para fazer o que cerca de 50 clubes e a Liga de Futebol Amador já fazem.",
+    "url": "https://www.jacarei.sp.leg.br/geral/paulinho-do-esporte-propoe-criacao-de-uma-diretoria-de-futebol-amador-em-jacarei/"
    }
   ]
  }

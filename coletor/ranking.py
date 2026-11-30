@@ -8,7 +8,9 @@ Metodologia aprovada pelo Fabio (inspirada no Ranking dos Políticos, ranking.or
     projetos de lei        20%    positivo +1, negativo −1, a definir 0, em dobro para autor e coautores
                                   (projetos_regras.py); voto nominal SIM soma os pontos do projeto, NÃO soma o inverso;
                                   por sessão no cargo; saldo zero = 5, melhor = 10, pior = 0
-    indicações             10%    por sessão no cargo, com teto: chegar à mediana da Câmara = 10
+    indicações             10%    por sessão no cargo, com teto: chegar à mediana da Câmara = 10. Pedidos de serviço
+                                  (tapa-buraco, poda etc.), cobranças e sugestões de economia contam a favor; cada
+                                  indicação que pede nova estrutura, cargo, programa ou evento (INDICACOES_NEGATIVAS) tira 1
     economia de gabinete   15%    gasto por sessão no cargo; menor = 10, maior = 0
     votações nominais      10%    % de boletins em que votou SIM ou NÃO (presidente não conta)
     emendas impositivas    15%    média de pontos por real destinado (tabela PONTOS_EMENDA)
@@ -38,7 +40,7 @@ DESCRICOES = {
     "presenca": "100% de presença = 10. Cada ponto percentual abaixo tira 0,5.",
     "fiscalizacao": "Requerimentos e pedidos de informação por sessão no cargo. Quem mais fez = 10.",
     "projetos": "Projetos que cortam impostos ou burocracia, dão transparência, sustam atos ou cortam benefícios políticos somam; os que repetem lei estadual ou federal, regulam demais, criam datas comemorativas, aumentam salários políticos ou impostos descontam. Autor e coautores levam em dobro; quem vota SIM leva os pontos do projeto, e quem vota NÃO leva o inverso. Saldo zero = 5.",
-    "indicacoes": "Indicações por sessão no cargo, com teto: chegar à mediana da Câmara já vale 10.",
+    "indicacoes": "Indicações por sessão no cargo, com teto: chegar à mediana da Câmara já vale 10. Pedidos de serviço (tapa-buraco, poda, manutenção), cobranças e sugestões de economia contam a favor. Cada indicação que pede ao poder público uma estrutura, cargo, programa ou evento novo tira 1 ponto.",
     "gastos": "Gastos de gabinete por sessão no cargo. Quem gastou menos = 10, quem gastou mais = 0.",
     "votacoes": "Parte dos boletins de votação nominal em que votou SIM ou NÃO. Abstenção ou ausência = zero.",
     "emendas": "Média dos pontos por real destinado: saúde, educação e segurança 10; assistência social, obras e meio ambiente 6; cultura 3; entidades esportivas, escolas de samba, festas e destinos sem justificativa −5.",
@@ -46,6 +48,15 @@ DESCRICOES = {
 
 ANOS = ("2025", "2026")
 TIPOS_VEREADOR = {"PLL", "PLCL", "PDL", "PR"}
+# Indicações que pedem mais Estado (estrutura, cargo, programa ou evento novo): cada uma tira 1 ponto da nota.
+# As indicações só estão publicadas em PDF, então a lista é mantida à mão a partir das notícias e da leitura.
+INDICACOES_NEGATIVAS = {
+    "paulinho-do-esporte": [
+        {"indicacao": "Diretoria de Futebol Amador (nov/2026)",
+         "motivo": "Pede uma diretoria nova na Secretaria de Esportes, com cargos e despesa, para fazer o que cerca de 50 clubes e a Liga de Futebol Amador já fazem.",
+         "url": "https://www.jacarei.sp.leg.br/geral/paulinho-do-esporte-propoe-criacao-de-uma-diretoria-de-futebol-amador-em-jacarei/"},
+    ],
+}
 MIN_VOTOS_BOLETIM = 12  # boletins com OCR incompleto ficam de fora
 
 # --------------------------------------------------------------- emendas
@@ -277,6 +288,10 @@ def calcular() -> dict:
                 n[k] = 10 * b[k] / mx[k] if mx[k] else 0.0
         if "indicacoes" in b:
             n["indicacoes"] = min(10.0, 10 * b["indicacoes"] / med_ind) if med_ind else 0.0
+            neg = INDICACOES_NEGATIVAS.get(vid, [])
+            if neg:
+                n["indicacoes"] = max(0.0, n["indicacoes"] - len(neg))
+                detalhe[vid]["indicacoes"] += f" ({len(neg)} pede{'m' if len(neg) > 1 else ''} mais Estado: −{len(neg)})"
         if "gastos" in b:
             amp = mx["gastos"] - mn["gastos"]
             n["gastos"] = 10 * (mx["gastos"] - b["gastos"]) / amp if amp else 10.0
@@ -312,6 +327,7 @@ def calcular() -> dict:
         "vereadores": vereadores,
         "projetos_classificados": classificados,
         "emendas_classificadas": {vid: d["itens"] for vid, d in sorted(em.items())},
+        "indicacoes_negativas": INDICACOES_NEGATIVAS,
     }
 
 
