@@ -1,0 +1,217 @@
+{
+ "0-es2015.c8109fa5a9ed5c6200a0.js": {
+  "paths": [],
+  "params": []
+ },
+ "1-es2015.a5f488ef7fc154eeb944.js": {
+  "paths": [],
+  "params": []
+ },
+ "2-es2015.4aab149c018ca88ab8b2.js": {
+  "paths": [],
+  "params": []
+ },
+ "3-es2015.20a3b8377eb7696ee047.js": {
+  "paths": [],
+  "params": []
+ },
+ "common-es2015.33f481f1230f68561994.js": {
+  "paths": [
+   "/aac_exib_sup",
+   "/licitacoes/contratos/ajustes",
+   "/licitacoes/contratos/anexos",
+   "/licitacoes/contratos/anexos.anexo",
+   "/licitacoes/contratos/consorciados",
+   "/licitacoes/contratos/contratos",
+   "/licitacoes/contratos/itens",
+   "/publicacoes/get_arquivo",
+   "/publicacoes/historico_publicacoes",
+   "/publicacoes/publicacoes"
+  ],
+  "params": []
+ },
+ "5-es2015.eaea7bc4a26a3bdf3ea7.js": {
+  "paths": [],
+  "params": []
+ },
+ "6-es2015.7932631a4f2061727dc2.js": {
+  "paths": [],
+  "params": []
+ },
+ "7-es2015.c69eb2b3fdbe32cbb127.js": {
+  "paths": [
+   "/emendas_parlamentares/anexo",
+   "/emendas_parlamentares/anexos",
+   "/emendas_parlamentares/anexos.anexo",
+   "/emendas_parlamentares/contas",
+   "/emendas_parlamentares/contratos",
+   "/emendas_parlamentares/detalhes-despesa",
+   "/emendas_parlamentares/detalhes-emenda",
+   "/emendas_parlamentares/origem_recurso",
+   "/emendas_parlamentares/receitas",
+   "/emendas_parlamentares/tipos_emenda"
+  ],
+  "params": [
+   "etEmendasAcao(){if(null==this.entidadeSelecionada||null==this.entidadeSelecionada)return void r()({message:\"Selecione a entidade \\xe9 obrigat\\xf3rio.\",position:{my:\"center\",at:\"center\"}},\"warning\",2e3);const e=this.anoSelecionado instanceof Date?this.anoSelecionado.getFullYear():this.anoSelecionado;this.params={ano_emenda:e,id_entidade:this.entidadeSelecionada},this.numeroEmenda&&(this.params.numero_emenda=this.numeroEmenda),this.tipoEmendaSelecionado&&(this.params.tipo_emenda=this.tipoEmendaSelecionado),this.origemRecursoSelecionada&&(this.params.esfera_governo=this.origemRecursoSelecionada),"
+  ]
+ },
+ "9-es2015.4b31be76a4cbfd82e16b.js": {
+  "paths": [
+   "/anos_meses_consulta",
+   "/execucao/adiantamentos/adiantamentos",
+   "/execucao/despesas_acao/despesas_acao",
+   "/execucao/despesas_detalhadas/anexo_nf",
+   "/execucao/despesas_detalhadas/despesas_detalhadas",
+   "/execucao/despesas_detalhadas/empenhos",
+   "/execucao/despesas_detalhadas/liquidacoes",
+   "/execucao/despesas_detalhadas/pagamentos",
+   "/execucao/despesas_extra_orcamentarias",
+   "/execucao/despesas_fonte_aplicacao/aplicacoes",
+   "/execucao/despesas_fonte_aplicacao/aplicacoes_por_fonte",
+   "/execucao/despesas_fonte_aplicacao/despesas_fonte_aplicacao",
+   "/execucao/despesas_fonte_aplicacao/fontes",
+   "/execucao/despesas_fonte_recursos/list_by_unidade",
+   "/execucao/despesas_paga_periodo/despesas_detalhes",
+   "/execucao/despesas_paga_periodo/despesas_paga_periodo",
+   "/execucao/despesas_suprimento_fundos/despesas_suprimento_fundos",
+   "/execucao/detalhamento_despesas/detalhamento_despesas",
+   "/execucao/diarias/diarias",
+   "/execucao/empenhos/anexo_nf",
+   "/execucao/empenhos/empenhos",
+   "/execucao/empenhos/liquidacoes",
+   "/execucao/empenhos/pagamentos",
+   "/execucao/ordem_cronologica/categorias",
+   "/execucao/ordem_cronologica/index",
+   "/execucao/ordem_cronologica/sub_categorias",
+   "/execucao/receitas/detalhadas/empenhos",
+   "/execucao/receitas/detalhadas/liquidacoes",
+   "/execucao/receitas/detalhadas/pagamentos",
+   "/execucao/receitas/duodecimos/duodecimos",
+   "/execucao/receitas/fonte_aplicacao/aplicacoes",
+   "/execucao/receitas/fonte_aplicacao/aplicacoes_por_fonte",
+   "/execucao/receitas/fonte_aplicacao/fonte_aplicacao",
+   "/execucao/receitas/fonte_aplicacao/fontes",
+   "/execucao/receitas/proprias/lista_plano_contas",
+   "/execucao/receitas/proprias/movimentacao_receita",
+   "/execucao/receitas/proprias/receitas_proprias",
+   "/execucao/receitas/repasses_duodecimos/repasses_duodecimos",
+   "/execucao/receitas/transferencias_recebidas/transferencias_ue",
+   "/execucao/receitas_extra_orcamentarias",
+   "/execucao/receitas_fonte_aplicacao/aplicacoes",
+   "/execucao/receitas_fonte_aplicacao/fontes",
+   "/execucao/repasse/anexos",
+   "/execucao/repasse/anexos.anexo",
+   "/execucao/repasse/terceiro_setor",
+   "/index_consultas_novas",
+   "/publicacoes/sub_tipo_dispositivo_legal",
+   "/sis_entidade"
+  ],
+  "params": [
+   "Visivel=!1,this.buscaAnual=!0,this.loadIndicatorVisible=!1,this.buttonText=\"Pesquisar\",this.disabled=!1,this.load_panel=!1,this.showPopupDadosAbertos=!1,this.linkEntidades=sessionStorage.getItem(\"baseApiUrl\")+\"/sis_entidade\",this.linkPecCicloAno=sessionStorage.getItem(\"baseApiUrl\")+\"/pec_ciclo_ano\",this.params={despesas_detalhadas:{id_entidade:\"\",filtro:\"\",ano:\"\",data_inicial:\"\",data_final:\"\"}},this.calculateSummary=e=>{if(\"finalize\"===e.summaryProcess&&this.despesasDetalhadasTotais)switch(e.name){case\"totalEmpenhado\":e.totalValue=this.despesasDetalhadasTotais.totalEmpenhado;break;case\"totalLi",
+   "ew Date(t).getFullYear()!==new Date(a).getFullYear())V()({message:\"A pesquisa por per\\xedodo deve ser feita no mesmo ano\",position:{my:\"center\",at:\"center\"}},\"warning\",1500);else{if(!(!0===r&&new Date(a).getTime()<new Date(t).getTime()))return this.layout=n,this.load_grid=!0,this.loadingContent(!0),this.params={ano:new Date(e).getFullYear(),dt_inicial:t,dt_final:a,id_entidade:o,dias:i,layout:n,conta:this.contaSelecionada},this.receitasPropriasService.getReceitasProprias(new Date(e).getFullYear(),t,a,o,i,n,this.contaSelecionada).subscribe(e=>{this.innerHeight=window.innerHeight,this.receitasPro"
+  ]
+ },
+ "10-es2015.b66c87519a2918661032.js": {
+  "paths": [
+   "/services/dividas_iss/cancelar",
+   "/services/dividas_iss/dividas_iss"
+  ],
+  "params": []
+ },
+ "11-es2015.df7e4b4a169cbfa3c531.js": {
+  "paths": [
+   "/${o}",
+   "/${this.getDespesaData}",
+   "/${this.getReceitaData.id_ficha}",
+   "/${this.id_empenho}",
+   "/${this.id_ficha}",
+   "/ano${n}/nr${s}",
+   "/c/${t.id_c_item}",
+   "/covid19/contratos",
+   "/covid19/contratos-repasse",
+   "/covid19/despesas",
+   "/covid19/detalhamento-despesas",
+   "/covid19/detalhamento-receitas",
+   "/covid19/processos-compra",
+   "/covid19/processos_contratos_itens",
+   "/covid19/receitas",
+   "/pc/${t.id_pc_item}"
+  ],
+  "params": []
+ },
+ "12-es2015.6ffd971a580fdc6dddd6.js": {
+  "paths": [
+   "/contatos/contatos"
+  ],
+  "params": []
+ },
+ "13-es2015.1b1313d277dfd29a6f70.js": {
+  "paths": [
+   "/aac_chamamentos",
+   "/aac_dispensas",
+   "/aac_exib_sup",
+   "/ds_aquisicao",
+   "/licitacoes/atas/ajustes",
+   "/licitacoes/atas/anexo.anexo",
+   "/licitacoes/atas/anexos",
+   "/licitacoes/atas/atas",
+   "/licitacoes/atas/itens",
+   "/licitacoes/chamamentos",
+   "/licitacoes/chamamentos/anexos.anexo",
+   "/licitacoes/chamamentos/anexos.json",
+   "/licitacoes/chamamentos/chamamentos",
+   "/licitacoes/chamamentos/new",
+   "/licitacoes/contratos/anexos",
+   "/licitacoes/contratos/anexos.anexo",
+   "/licitacoes/convenios/ajustes",
+   "/licitacoes/convenios/convenios",
+   "/licitacoes/convenios/prestacao_contas",
+   "/licitacoes/dispensas",
+   "/licitacoes/dispensas/dispensas",
+   "/licitacoes/dispensas/ds_modalidade",
+   "/licitacoes/empresas_penalizadas/index",
+   "/licitacoes/licitacoes",
+   "/licitacoes/manifestacao-interesse",
+   "/licitacoes/manifestacao_interesse/manifestacao_interesse",
+   "/licitacoes/obras/ajustes",
+   "/licitacoes/obras/anexos",
+   "/licitacoes/obras/anexos.anexo",
+   "/licitacoes/obras/cronogramas",
+   "/licitacoes/obras/detalhes",
+   "/licitacoes/obras/itens",
+   "/licitacoes/obras/obras",
+   "/licitacoes/processo/",
+   "/pca/pcas",
+   "/pca/pcas/anos_disponiveis",
+   "/pca/pcas/exportar_itens",
+   "/pca/pcas/unidades_compra",
+   "/publicacoes/get_arquivo",
+   "/sis_pessoa",
+   "/sup_itens",
+   "/sup_processo_compra"
+  ],
+  "params": [
+   ")u()({message:\"Informe os dados conforme o Tipo de consulta (obrigat\\xf3rio): Anual ou Per\\xedodo\",position:{my:\"center\",at:\"center\"}},\"warning\",3500);else{if(!(!0===m&&new Date(o).getTime()<new Date(e).getTime()))return this.loadIndicatorVisible=!0,this.buttonText=\"Processando...\",this.disabled=!0,this.params={data_inicial:e,data_final:o,ano:a,aquisicao:i,numero_processo:n,objeto:s,numero_modalidade:r,numero_chamamento:d,id_entidade:c,situacao_processo_compra:b},this.chamamentosService.getChamamentos(this.params.data_inicial,this.params.data_final,this.params.ano,this.params.aquisicao,this.pa",
+   "({height:40})}onCellPrepared(e){\"header\"===e.rowType&&(e.cellElement.addClass(\"text-center\"),e.cellElement.addClass(\"text-middle\"))}getContratos(e,o,a,t,i,n){if(this.contratos=null,void 0!==e||(void 0!==a||void 0!==t)&&void 0!==i)return this.innerHeight=window.innerHeight-44,this.loadingContent(!0),this.params={ano:i,credor_selecionado:n,data_inicial:a,data_final:t,id_entidade:e},this.contratosService.getContratos(a,t,i,e,n,o).subscribe(e=>{this.retornoServico(o,e,\"Contratos\")},e=>this.exibeErro(e),()=>{this.linkApi=sessionStorage.getItem(\"baseApiUrl\")+`${this.contratosService.apiPath}?${this.",
+   "nt.addClass(\"text-middle\"))}getConvenios(e,o,a,t){if(this.convenios=null,void 0===e||void 0===o||void 0===a)u()({message:\"Selecione datas v\\xe1lidas e a entidade\",position:{my:\"center\",at:\"center\"}},\"warning\",2e3);else{if(!(new Date(o).getTime()<new Date(e).getTime()))return this.loadingContent(!0),this.params={data_inicial:e,data_final:o,id_entidade:a},this.conveniosService.getConvenios(e,o,a,t).subscribe(e=>{this.retornoServico(t,e.convenios,\"Convenios\")},e=>this.exibeErro(e),()=>{this.linkApi=sessionStorage.getItem(\"baseApiUrl\")+`${this.conveniosService.apiPath}?${this.conveniosService.para",
+   ")u()({message:\"Informe os dados conforme o Tipo de consulta (obrigat\\xf3rio): Anual ou Per\\xedodo\",position:{my:\"center\",at:\"center\"}},\"warning\",3500);else{if(!(!0===l&&new Date(o).getTime()<new Date(e).getTime()))return this.loadIndicatorVisible=!0,this.buttonText=\"Processando...\",this.disabled=!0,this.params={data_inicial:e,data_final:o,ano:a,numero_processo:i,nr_modalidade:n,objeto:s,id_entidade:b,situacao_processo_compra:r,id_modalidade:d,formato:c},this.dispensasService.getDispensas(this.params.data_inicial,this.params.data_final,this.params.ano,this.params.numero_processo,this.params.nr_",
+   "his.buscaPeriodo&&null==a&&void 0!==e&&void 0!==o;if(void 0!==t&&(void 0!==a&&this.buscaAnual&&null==e&&null==o||l)){if(!(l&&new Date(o).getTime()<new Date(e).getTime()))return this.loadIndicatorVisible=!0,this.buttonText=\"Processando...\",this.disabled=!0,e=this.formataData(e),o=this.formataData(o),this.params={data_inicial:e,data_final:o,ano:a,modalidade:i,numero_processo:n,objeto:s,numero_modalidade:r,numero_edital:d,id_entidade:c,id_situacao_licitacao:b.id,tipo_situacao:b.tipo_situacao},this.licitacoesService.getLicitacoes({data_inicial:this.params.data_inicial,data_final:this.params.data_f",
+   ")u()({message:\"Informe os dados conforme o Tipo de consulta (obrigat\\xf3rio): Anual ou Per\\xedodo\",position:{my:\"center\",at:\"center\"}},\"warning\",3500);else{if(!(!0===c&&new Date(o).getTime()<new Date(e).getTime()))return this.loadIndicatorVisible=!0,this.buttonText=\"Processando...\",this.disabled=!0,this.params={data_inicial:e,data_final:o,ano:a,numero_processo:i,objeto:n,id_entidade:d},this.manifestacaoInteresseService.getManifestacoes(this.params).subscribe(e=>{this.manifestacoes=e.manifestacoes},e=>this.exibeErro(e),()=>{this.btnFormulario=!1,this.linkApi=sessionStorage.getItem(\"baseApiUrl\")",
+   ".getAnosDisponiveis(this.entidade_selecionada),this.ano=this.anos[this.anos.length-1]}))}carregarOpcoes(){this.anos=[],this.unidadesCompra=[],this.carregarAnos(),this.carregarUndiadesCompra()}carregarPcas(){var e,o;return Object(jt.a)(this,void 0,void 0,(function*(){this.loadIndicatorVisible=!0;try{this.params={id_entidade:this.entidade_selecionada,ano:this.ano,id_unidade_compra:null!==(e=this.unidadeCompra)&&void 0!==e?e:\"\"},this.pcas=yield this.pcaService.getPcas(this.entidade_selecionada,this.ano,null!==(o=this.unidadeCompra)&&void 0!==o?o:\"\")}finally{this.loadIndicatorVisible=!1}}))}showIt"
+  ]
+ },
+ "14-es2015.a4b83fb1e6b376cf1a94.js": {
+  "paths": [
+   "/materiais/incorporacoes",
+   "/materiais/patrimonios",
+   "/materiais/subtipos_patrimonio"
+  ],
+  "params": [
+   "\",at:\"center\"}},\"warning\",1500);else if(!0===s&&new Date(i).getTime()<new Date(a).getTime())n()({message:\"A data inicial deve ser menor ou igual a data final\",position:{my:\"center\",at:\"center\"}},\"warning\",2e3);else{if(void 0!==r&&\"\"!==r)return this.layout=t,this.load_grid=!0,this.loadingContent(!0),this.params={ano:o,dt_inicial:a,dt_final:i,id_entidade:e,layout:t,tipo_incorporacao:d,tipo_data:r,id_subtipo:l},this.patrimoniosService.getPatrimonios(this.params).subscribe(o=>{this.patrimonios=o.patrimonios,this.load_grid=!1},o=>this.exibeErro(o),()=>{this.loadingContent(!1),o=void 0,a=void 0,i=vo"
+  ]
+ },
+ "15-es2015.cf9c9d50924bb9cf88de.js": {
+  "paths": [],
+  "params": []
+ }
+}
