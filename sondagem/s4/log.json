@@ -1,0 +1,44 @@
+[
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api-docs/v1/swagger.json",
+  200,
+  "application/json",
+  309
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/main-es2015.b9e1a7e9cc27efa93bc0.js",
+  200,
+  "application/javascript",
+  7448164
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api/aac_clientes",
+  200,
+  "application/json; charset=utf-8",
+  275461
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api/entidades",
+  404,
+  "text/html; charset=utf-8",
+  1631
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api/portal/entidades",
+  404,
+  "text/html; charset=utf-8",
+  1631
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api/rh/rh_competencia",
+  200,
+  "application/json; charset=utf-8",
+  631
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api/execucao/receita/repasses_duodecimos",
+  404,
+  "text/html; charset=utf-8",
+  1631
+ ]
+]

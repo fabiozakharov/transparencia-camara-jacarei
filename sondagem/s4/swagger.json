@@ -1,0 +1,1 @@
+{"swagger":"2.0","info":{"title":"Portal da Transparência API","version":"v1","description":"API do Portal da Transparência - Informações administrativas públicas do município"},"host":"siap.jacarei.sp.gov.br","basePath":"/api","consumes":["application/json"],"produces":["application/json"],"paths":{}}
