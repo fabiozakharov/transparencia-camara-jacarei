@@ -1,0 +1,44 @@
+[
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/assets/env.cliente.json",
+  200,
+  "application/json",
+  143
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/main-es2015.b9e1a7e9cc27efa93bc0.js",
+  200,
+  "application/javascript",
+  7448164
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/api",
+  404,
+  "text/html",
+  548
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/api-docs",
+  404,
+  "text/html",
+  548
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/api/api-docs",
+  404,
+  "text/html",
+  548
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api",
+  404,
+  "text/html; charset=utf-8",
+  1631
+ ],
+ [
+  "https://siap.jacarei.sp.gov.br/portal-transparencia/api-docs",
+  200,
+  "text/html; charset=utf-8",
+  5687
+ ]
+]
