@@ -1,48 +1,30 @@
-"""Sondagem 3: descobre a API do portal SIAP (env.cliente.json, api-docs) e
-trechos do bundle em volta das chamadas de RH, despesas e duodécimos."""
+"""Sondagem 4: swagger da API do portal SIAP, entidades e competências."""
 import json, re
 from pathlib import Path
 import requests
 
-OUT = Path(__file__).resolve().parent.parent / "sondagem" / "s3"
+OUT = Path(__file__).resolve().parent.parent / "sondagem" / "s4"
 OUT.mkdir(parents=True, exist_ok=True)
 S = requests.Session()
 S.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
-B = "https://siap.jacarei.sp.gov.br/portal-transparencia/"
+S.headers["Accept"] = "application/vnd.api+json, application/json"
+API = "https://siap.jacarei.sp.gov.br/portal-transparencia/api"
 log = []
 def get(u, **kw):
     try:
-        r = S.get(u, timeout=60, **kw); log.append([u, r.status_code, r.headers.get("content-type", ""), len(r.content)]); return r
+        r = S.get(u, timeout=90, **kw); log.append([r.url, r.status_code, r.headers.get("content-type", ""), len(r.content)]); return r
     except Exception as e:
         log.append([u, "ERRO", str(e)[:200]]); return None
-
-env = get(B + "assets/env.cliente.json")
-(OUT / "env.txt").write_bytes(env.content if env is not None else b"")
-js = get(B + "main-es2015.b9e1a7e9cc27efa93bc0.js").text
-trechos = {}
-for termo in ["baseApiUrl", "getApiDocsUrl", "servidores_ativos", "estruturas_remuneratorias", "rh_competencia", "duodecimo", "repasses",
-              "despesas-detalhadas", "despesas_detalhadas", "despesas-paga-periodo", "empenhos", "adiantamento", "entidade", "orgao", "detalhamento",
-              "despesas-acao", "despesas_acao", "exercicio", "/execucao", "HttpParams", "competencia"]:
-    pos = [m.start() for m in re.finditer(re.escape(termo), js)][:12]
-    trechos[termo] = [js[max(0, p - 500): p + 700] for p in pos]
-(OUT / "trechos.json").write_text(json.dumps(trechos, ensure_ascii=False, indent=1), encoding="utf-8")
-# endpoints candidatos
-try:
-    cfg = env.json()
-except Exception:
-    cfg = {}
-api = None
-for k, v in (cfg.items() if isinstance(cfg, dict) else []):
-    if isinstance(v, str) and v.startswith("http"):
-        api = api or v
-cands = []
-if api:
-    for p in ["", "/api-docs", "/api-docs/", "/v2/api-docs", "/swagger.json", "/api/api-docs", "/api/swagger.json", "/api"]:
-        cands.append(api.rstrip("/") + p)
-cands += ["https://siap.jacarei.sp.gov.br/api", "https://siap.jacarei.sp.gov.br/api-docs", "https://siap.jacarei.sp.gov.br/api/api-docs",
-          "https://siap.jacarei.sp.gov.br/portal-transparencia/api", "https://siap.jacarei.sp.gov.br/portal-transparencia/api-docs"]
-for u in cands:
-    r = get(u)
+def salvar(n, r):
     if r is not None:
-        (OUT / ("api_" + re.sub(r"[^A-Za-z0-9]+", "_", u)[-60:] + ".txt")).write_bytes(r.content[:2_000_000])
+        (OUT / n).write_bytes(r.content[:5_000_000])
+
+salvar("swagger.json", get("https://siap.jacarei.sp.gov.br/portal-transparencia/api-docs/v1/swagger.json"))
+js = get("https://siap.jacarei.sp.gov.br/portal-transparencia/main-es2015.b9e1a7e9cc27efa93bc0.js").text
+paths = sorted(set(re.findall(r"""apiPath\s*=\s*["'`]([^"'`]+)""", js)) | set(re.findall(r"""apiUrl\s*\+\s*["'`]([^"'`]+)""", js)))
+(OUT / "paths.json").write_text(json.dumps(paths, ensure_ascii=False, indent=1), encoding="utf-8")
+setp = [js[max(0, m.start() - 200): m.start() + 600] for m in re.finditer(r"setParams\(e\)\{", js)][:3]
+(OUT / "setparams.txt").write_text("\n\n----\n\n".join(setp), encoding="utf-8")
+for p in ["/aac_clientes", "/entidades", "/portal/entidades", "/rh/rh_competencia", "/execucao/receita/repasses_duodecimos"]:
+    salvar("r_" + re.sub(r"\W+", "_", p) + ".json", get(API + p))
 (OUT / "log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
