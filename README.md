@@ -25,3 +25,4 @@ python coletor/coletar.py
 | `dados/votacoes.json` | Cada item votado nas sessões, com resultado e contagem de votos tirados das atas; votos nominais por vereador quando o boletim (PDF escaneado, lido por OCR) é reconhecido. |
 | `dados/boletins_texto/` | Texto OCR dos boletins de votação, para conferência. |
 | `dados/emendas.json` | Emendas impositivas desta legislatura: cada destino com órgão, valor e categoria (Saúde, Educação, Esporte, Cultura, Assistência social, Obras e meio ambiente, Outros), mais totais por vereador. |
+| `dados/custos.json` | Custos: despesa paga da Câmara por elemento e mês (portal SIAP, entidade Câmara), quadro de pessoal por cargo, salário por cargo, gastos de cada gabinete por tipo e mês (painel oficial "Gastos Vereadores Mensal") e limites da Portaria 57/2024. Gera `painel/custos.js` para a tela `painel/custos.html`. |
