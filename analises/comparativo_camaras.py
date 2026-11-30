@@ -44,11 +44,11 @@ if z:
         if norm(row["DS_CARGO"]) == "VEREADOR":
             vagas[norm(row["NM_UE"])] = int(row["QT_VAGA"])
     out["fontes"]["vagas"] = "TSE consulta_vagas_2024"
-out["fontes"]["despesa"] = "SICONFI DCA 2024 Anexo I-E, função 01 Legislativa"
+out["fontes"]["despesa"] = "SICONFI DCA 2025 Anexo I-E, função 01 Legislativa"
 linhas = []
 for c in sorted(sel):
     m = out["municipios"][c]
-    r = get("https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca", params={"an_exercicio": 2024, "no_anexo": "DCA-Anexo I-E", "id_ente": c})
+    r = get("https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca", params={"an_exercicio": 2025, "no_anexo": "DCA-Anexo I-E", "id_ente": c})
     itens = r.json().get("items", []) if r else []
     leg = [i for i in itens if str(i.get("conta", "")).startswith("01 - Legislativa")]
     m["dca_legislativa"] = [{k: i.get(k) for k in ("conta", "coluna", "valor", "instituicao")} for i in leg]
@@ -58,6 +58,7 @@ for c in sorted(sel):
     m["regiao"] = c in reg or c == JAC
     linhas.append(c); time.sleep(1)
 out["selecionados"] = linhas
+print("FONTES", json.dumps(out["fontes"], ensure_ascii=False))
 json.dump(out, open("analises/comparativo_camaras.json", "w"), ensure_ascii=False, indent=1)
 for c in linhas:
-    m = out["municipios"][c]; print(c, m["nome"], m["populacao"], m.get("pib_mil"), m["vereadores"], m["despesa_legislativa_liquidada"])
+    m = out["municipios"][c]; print("LINHA", c, m["nome"], m["populacao"], m.get("pib_mil"), m["vereadores"], m["despesa_legislativa_liquidada"])
