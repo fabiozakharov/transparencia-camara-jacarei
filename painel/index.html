@@ -67,6 +67,7 @@ details{margin-top:4px}summary{cursor:pointer;color:var(--mut);font-size:14px;mi
 .cl.adef{background:light-dark(#FBEBC8,#47380F);color:light-dark(#6B4A00,#F2D27E)}
 .stk{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--line)}.stk i{display:block;height:100%}
 .stk .positivo,.lg .positivo{background:light-dark(#2E8B57,#5FC48A)}.stk .negativo,.lg .negativo{background:light-dark(#C0392B,#E57368)}.stk .neutro,.lg .neutro{background:light-dark(#9A9A9A,#777)}.stk .adef,.lg .adef{background:light-dark(#D4A017,#C9A23A)}
+.ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.ex span{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:1px 8px}.ex .p{border-color:light-dark(#2E8B57,#5FC48A)}.ex .n{border-color:light-dark(#C0392B,#E57368)}
 .lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin:6px 0 12px}.lg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 @media(max-width:600px){.bar{grid-template-columns:8em minmax(0,1fr) 6.5em}.it{grid-template-columns:minmax(0,1fr)}.it .r{text-align:left}}
 </style></head><body>
@@ -234,6 +235,8 @@ function licitacoes(){
 
 const CLS=['positivo','negativo','neutro','a definir'], CLR={positivo:'Positivo',negativo:'Negativo',neutro:'Neutro','a definir':'A definir'};
 const ccl=c=>c==='a definir'?'adef':c;
+const EIX={despesa:'despesa pública',intervencao:'intervenção no setor privado',regulacao:'regulação da vida do cidadão'};
+const eixos=p=>p.e?`<div class="ex">${Object.keys(EIX).map(k=>{const v=p.e[k]||0;return `<span class="${v>0?'p':v<0?'n':''}">${v>0?'Menos':v<0?'Mais':'Não muda'} ${EIX[k]}</span>`}).join('')}</div>`:'';
 let lf={c:'',v:'',q:'',lim:40};
 function liberal(){
   const A=X.PL||[];
@@ -248,14 +251,14 @@ function liberal(){
   const sug=A.filter(p=>p.sg).length;
   return `<h2>Projetos pela ótica liberal</h2>
   <p class="q" style="margin:0 0 16px">Cada projeto lido por uma pergunta: ele diminui ou aumenta o tamanho do Estado, a despesa pública e a intervenção na vida das pessoas e das empresas?</p>
-  <div class="kpis">${kpi('Projetos avaliados',A.length)}${CLS.map(c=>`<div class="kpi"><span><span class="cl ${ccl(c)}">${CLR[c]}</span></span><div class="big">${cnt(c)}</div></div>`).join('')}</div>
+  <div class="kpis">${kpi('Projetos avaliados',A.length)}${CLS.filter(c=>cnt(c)||c!=='a definir').map(c=>`<div class="kpi"><span><span class="cl ${ccl(c)}">${CLR[c]}</span></span><div class="big">${cnt(c)}</div></div>`).join('')}</div>
   <h3>Saldo por vereador (positivos menos negativos)</h3>
   <div class="lg">${CLS.map(c=>`<span><b class="${ccl(c)}"></b>${CLR[c]}</span>`).join('')}</div>
   <div class="bars">${ord.map(([k,o,s])=>`<button class="bar lbv" data-v="${k}" aria-pressed="${lf.v===k}"><span>${esc(N[k])}</span><span class="stk">${CLS.map(c=>o[c]?`<i class="${ccl(c)}" style="width:${o[c]/mx*100}%" title="${CLR[c]}: ${o[c]}"></i>`:'').join('')}</span><span class="n">${s>0?'+':''}${s}</span></button>`).join('')}</div>
   <div class="filters">${sel('lc','Classe',CLS.map(c=>CLR[c]),CLR[lf.c]||'')}<label><select id="lv" aria-label="Vereador"><option value="">Vereador: todos</option>${VER.slice(1).map(k=>`<option value="${k}" ${lf.v===k?'selected':''}>${esc(N[k])}</option>`).join('')}</select></label><input id="lq" type="search" placeholder="Buscar por assunto, número ou motivo" value="${esc(lf.q)}"></div>
-  <div class="list">${L.slice(0,lf.lim).map(p=>`<div class="it"><div><strong>${esc(p.k)}</strong> · ${esc(p.s)}<div class="m" style="color:var(--ink)">${esc(p.m)}${p.sg?' <span class="tag">avaliação sugerida, a conferir</span>':''}</div><div class="m">${p.a.map(a=>esc(N[a]||a)).join(', ')||'autoria não identificada'} · ${dt(p.d)}${p.n?' · '+esc(p.n):p.st?' · '+esc(p.st):''}${p.u?` · <a href="${esc(p.u)}">PDF do projeto</a>`:''}</div></div><div class="r"><span class="cl ${ccl(p.c)}">${CLR[p.c]}</span></div></div>`).join('')||'<p class="empty">Nenhum projeto com esses filtros.</p>'}</div>
+  <div class="list">${L.slice(0,lf.lim).map(p=>`<div class="it"><div><strong>${esc(p.k)}</strong> · ${esc(p.s)}<div class="m" style="color:var(--ink)">${esc(p.m)}${p.sg?' <span class="tag">avaliação sugerida, a conferir</span>':''}</div>${eixos(p)}<div class="m">${p.a.map(a=>esc(N[a]||a)).join(', ')||'autoria não identificada'} · ${dt(p.d)}${p.n?' · '+esc(p.n):p.st?' · '+esc(p.st):''}${p.u?` · <a href="${esc(p.u)}">PDF do projeto</a>`:''}</div></div><div class="r"><span class="cl ${ccl(p.c)}">${CLR[p.c]}</span></div></div>`).join('')||'<p class="empty">Nenhum projeto com esses filtros.</p>'}</div>
   ${L.length>lf.lim?`<div class="more"><button id="lmais">Mostrar mais (${L.length-lf.lim})</button></div>`:''}
-  <p class="lead" style="font-size:14px;margin-top:12px">Positivo: reduz gasto, tributo, burocracia ou intervenção. Negativo: cria despesa, órgão, obrigação ou regulação nova. Neutro: sem efeito relevante nesse sentido. A definir: depende de critério ainda em decisão.${sug?` ${sug} avaliações ainda são sugestões e estão marcadas para conferência.`:''} No ranking, o autor ganha +2 por projeto positivo e perde 2 por negativo.</p>`;
+  <p class="lead" style="font-size:14px;margin-top:12px">Cada projeto é lido em três eixos: despesa do poder público, intervenção no que empresas e entidades privadas podem fazer, e regulação da vida do jacareiense. Cada eixo vale +1 (menos), 0 ou −1 (mais). A soma define a classe: positiva, positivo; zero, neutro; negativa, negativo.${sug?` ${sug} avaliações ainda são sugestões e estão marcadas para conferência.`:''} No ranking, o autor ganha +2 por projeto positivo e perde 2 por negativo.</p>`;
 }
 function drawLib(){
   const E=document.getElementById('liberal');E.innerHTML=liberal();
