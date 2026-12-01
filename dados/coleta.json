@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-11-30T12:58:39+00:00",
+ "executado_em": "2026-12-01T13:51:47+00:00",
  "fonte": "https://www.jacarei.sp.leg.br",
  "trabalhos": {
   "itens_lidos": 7705,
@@ -21,7 +21,7 @@
  },
  "projetos": {
   "projetos": 355,
-  "titulos_fora_do_padrao": 2798
+  "titulos_fora_do_padrao": 2804
  },
  "boletins": {
   "boletins": 245,
@@ -157,7 +157,7 @@
   "falhas": []
  },
  "noticias": {
-  "noticias": 1485,
+  "noticias": 1487,
   "paginas": 15
  },
  "licitacoes": {
