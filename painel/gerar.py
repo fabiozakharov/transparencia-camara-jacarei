@@ -90,7 +90,8 @@ if ranking:
          "at": ranking.get("atualizado", "")}
 sit = {x["k"]: x["st"] for x in P}
 PL = [{"k": x["projeto"], "s": x["assunto"][:240], "a": x["autores"], "c": x["classe"], "m": x["motivo"], "sg": 1 if x.get("sugerido") else 0,
-       "pt": x.get("pontos_autor", 0), "n": x.get("norma"), "d": x.get("data") or "", "u": x.get("url") or "", "st": sit.get(x["projeto"], "")}
+       "pt": x.get("pontos_autor", 0), "n": x.get("norma"), "d": x.get("data") or "", "u": x.get("url") or "", "st": sit.get(x["projeto"], ""),
+       "e": x.get("eixos"), "sa": x.get("saldo")}
       for x in (ranking or {}).get("projetos_classificados", [])]
 AP = [{"n": a["numero"], "d": a["data"], "t": a["tema"], "co": a["comissao"], "p": a["presentes"], "m": a["conduziram"], "u": a["url"]}
       for a in ler("audiencias.json", [])]
