@@ -733,6 +733,21 @@
     "etapa": "03 parecer c1",
     "data": "2026-11-24",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PDL-012.2026-03_parecer-c1-Daniel-Concede-Titulo-de-Cidadania.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-03",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PDL-012.2026-01_projeto-Daniel-Concede-Titulo-de-Cidadania.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-03",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PDL-012.2026-02_parecer-jur-Daniel-Concede-Titulo-de-Cidadania.pdf"
+   },
+   {
+    "etapa": "03 parecer c1",
+    "data": "2026-12-03",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PDL-012.2026-03_parecer-c1-Daniel-Concede-Titulo-de-Cidadania.pdf"
    }
   ]
  },
@@ -3841,7 +3856,7 @@
    "prefeito"
   ],
   "assunto": "Altera a Lei Municipal nº 6.229",
-  "norma": null,
+  "norma": "Lei 6868",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -3872,6 +3887,11 @@
     "etapa": "03 parecer c1.3",
     "data": "2026-08-21",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLE-019.2026-03_parecer-c1.3-Prefeito-Altera-a-Lei-Municipal-nº-6.229.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-02",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6868-01_projeto-PLE-019.2026-Prefeito-Altera-a-Lei-Municipal-no-6.229.pdf"
    }
   ]
  },
@@ -4652,7 +4672,7 @@
    "prefeito"
   ],
   "assunto": "Altera a Lei Municipal nº 6.770",
-  "norma": null,
+  "norma": "Lei 6877",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -4683,6 +4703,11 @@
     "etapa": "03 parecer C1.3",
     "data": "2026-09-11",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/09/PLE-025.2026-03_parecer-C1.3-Prefeito-Altera-a-Lei-Municipal-nº-6.770.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-02",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6877-01_projeto-PLE-025.2026-Prefeito-Altera-a-Lei-Municipal-no-6.770.pdf"
    }
   ]
  },
@@ -4783,7 +4808,7 @@
    "prefeito"
   ],
   "assunto": "Altera Lei nº 5772 que institui o CAE",
-  "norma": null,
+  "norma": "Lei 6880",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -4814,6 +4839,11 @@
     "etapa": "03 parecer C1.2.4",
     "data": "2026-10-02",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLE-026.2026-03_parecer-C1.2.4-Prefeito-Altera-Lei-nº-5772-que-institui-o-CAE.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-02",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6880-01_projeto-PLE-026.2026-Prefeito-Altera-Lei-no-5772-que-institui-o-CAE.pdf"
    }
   ]
  },
@@ -5030,7 +5060,7 @@
    "prefeito"
   ],
   "assunto": "Institui o Programa Cidade Bonita (2)",
-  "norma": null,
+  "norma": "Lei 6887",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -5066,6 +5096,11 @@
     "etapa": "05 em1 e parecer",
     "data": "2026-11-05",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-028.2026-05_em1-e-parecer-Prefeito-Institui-o-Programa-Cidade-.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-02",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6887-01_projeto-PLE-028.2026-Prefeito-Institui-o-Programa-Cidade-Bonita.pdf"
    }
   ]
  },
@@ -5282,7 +5317,7 @@
    "prefeito"
   ],
   "assunto": "Regularização de edificações no município",
-  "norma": null,
+  "norma": "Lei 6886",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -5318,6 +5353,11 @@
     "etapa": "05 em01",
     "data": "2026-11-05",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-030.2026-05_em01-Prefeito-Regularizacao-de-edificacoes-no-muni.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-02",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6886-01_projeto-PLE-030.2026-Prefeito-Regularizacao-de-edificacoes-no-municipio.pdf"
    }
   ]
  },
@@ -5383,7 +5423,7 @@
    "prefeito"
   ],
   "assunto": "Institui a Política Municipal de Alfabetização",
-  "norma": null,
+  "norma": "Lei 6885",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -5414,6 +5454,11 @@
     "etapa": "03 parecer c4.1",
     "data": "2026-10-28",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLE-031.2026-03_parecer-c4.1-Prefeito-Institui-a-Politica-Municipal-de-Alfabetizacao-1.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-02",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6885-01_projeto-PLE-031.2026-Prefeito-Institui-a-Politica-Municipal-de-Alfabetizacao.pdf"
    }
   ]
  },
@@ -14790,6 +14835,11 @@
     "etapa": "01 projeto",
     "data": "2026-11-24",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-080.2026-01_projeto-PCondutores-Institui-e-inclui-a-Encontros-.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-03",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-080.2026-02_parecer-jur-PCondutores-Institui-e-inclui-a-Encont.pdf"
    }
   ]
  },
@@ -14836,6 +14886,11 @@
     "etapa": "02 parecer jur",
     "data": "2026-12-02",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-081.2026-02_parecer-jur-PCondutores-Dispoe-sobre-a-denominacao.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-03",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-081.2026-02_parecer-jur-PCondutores-Dispoe-sobre-a-denominacao-1.pdf"
    }
   ]
  },
