@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Custos da Câmara de Jacareí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&family=Inter:wght@400;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+/* Mesma linguagem do painel: boletim cívico monocromático; cor só nas séries dos gráficos. */
+:root{color-scheme:light dark;--bg:light-dark(#F2F2F2,#080808);--card:light-dark(#FFFFFF,#292929);--ink:light-dark(#080808,#FFFFFF);--mut:light-dark(#555,#B5B5B5);--line:light-dark(#DDD,#3A3A3A);--soft:light-dark(#F2F2F2,#1a1a1a);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b);--s6:light-dark(#008a17,#0aac23);--s7:light-dark(#6a4ce2,#9887ef);--s8:light-dark(#ec4647,#eb6263);
+--crit:light-dark(#C0392B,#E57368);--warn:light-dark(#B7791F,#E0A643)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.cover{background:#080808;color:#fff}.cover .lead{color:#B5B5B5}
+h1,h2,h3,.big{font-family:Manrope,Inter,sans-serif;font-weight:800}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
+h2{font-size:24px;margin:0 0 6px}h3{font-size:17px;margin:18px 0 8px}
+.q{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(19px,2.2vw,24px);margin:14px 0 0;max-width:44ch}
+.lead{color:var(--mut);max-width:72ch;margin:0}
+.views{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}.views a{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:20px;border:1px solid #555;color:#B5B5B5;text-decoration:none;font-weight:600;font-size:15px}
+.views a[aria-current]{background:#fff;color:#080808;border-color:#fff}
+section.blk{margin:0 0 40px}
+.sub{color:var(--mut);margin:0 0 14px;max-width:80ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kpi span{display:block;color:var(--mut);font-size:14px}.kpi .big{font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums}
+.kpi small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:14px}
+.hero .big{font-size:clamp(36px,6vw,60px);line-height:1;font-variant-numeric:tabular-nums}
+.hero p{margin:6px 0 0;color:var(--mut)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+select,input{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+input[type=number]{width:7.5em}
+label.f{display:inline-flex;gap:8px;align-items:center;font-size:15px;color:var(--mut)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+/* gráfico de colunas mensais */
+.cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;align-items:end;height:220px;border-bottom:1px solid var(--line);padding-top:8px}
+.col{display:flex;flex-direction:column-reverse;gap:2px;height:100%;justify-content:flex-start;position:relative;cursor:default}
+.col i{display:block;width:100%}.col i:last-child{border-radius:4px 4px 0 0}
+.col:hover i,.col:focus i{filter:brightness(1.1)}
+.xl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;font-size:12px;color:var(--mut);text-align:center;margin-top:4px}
+.tip{position:fixed;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.18);z-index:9;max-width:280px}
+.tip b{display:block;margin-bottom:3px}.tip .r{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin:8px 0 10px}
+/* barras horizontais */
+.hb{display:grid;grid-template-columns:13em minmax(0,1fr) 7.5em;gap:6px 10px;align-items:center;font-size:15px}
+.hb .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.stk{display:flex;gap:2px;height:16px;background:transparent}.stk i{display:block;height:100%}.stk i:last-child{border-radius:0 4px 4px 0}
+.trk{height:14px;background:var(--line);border-radius:7px;position:relative;overflow:visible}
+.trk i{display:block;height:100%;background:var(--ink);border-radius:7px;max-width:100%}
+.trk.over i{background:var(--crit)}.trk.near i{background:var(--warn)}
+.trk .lim{position:absolute;right:0;top:-4px;bottom:-4px;width:2px;background:var(--mut)}
+.wide{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 6px;border-top:1px solid var(--line);text-align:right;vertical-align:top;white-space:nowrap}
+th{color:var(--mut);font-weight:600;font-size:13px;border-top:0}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:10em}
+td small{display:block;color:var(--mut);font-size:12px}
+tr.tot td{font-weight:600}
+td.mx{font-weight:700}
+.st{font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;white-space:nowrap}
+.st.over{background:light-dark(#F7DEDC,#4A1C19);color:light-dark(#8A1F17,#F4ADA6)}.st.near{background:light-dark(#FBEBC8,#47380F);color:light-dark(#6B4A00,#F2D27E)}.st.ok{background:light-dark(#E6E6E6,#3A3A3A);color:light-dark(#333,#DDD)}
+.note{font-family:"Playfair Display",Georgia,serif;font-style:italic;border-left:3px solid var(--ink);padding:2px 0 2px 12px;margin:0 0 14px}
+.anl{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.anl .card h3{margin-top:0}
+.anl ul{margin:0;padding-left:18px}.anl li{margin:4px 0}
+details{margin-top:8px}summary{cursor:pointer;color:var(--mut);font-size:14px;min-height:32px}
+.src{font-size:14px;color:var(--mut)}.src a{color:inherit}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:640px){.hb{grid-template-columns:8.5em minmax(0,1fr) 6em;font-size:14px}.cols{height:170px}.xl span:not(:nth-child(3n+1)){visibility:hidden}.xl{font-size:11px}.kpis{grid-template-columns:minmax(0,1fr)}.kpi .big{font-size:22px!important}}
+</style></head><body>
+<header class="cover"><section class="band">
+<nav class="views" aria-label="Telas"><a href="index.html#todos">Painel por vereador</a><a href="index.html#liberal">Projetos pela ótica liberal</a><a href="custos.html" aria-current="page">Custos da Câmara</a></nav>
+<h1>Quanto custa a Câmara de Jacareí</h1>
+<p class="lead">Despesa paga pela Câmara mês a mês, gastos de cada gabinete por tipo, uso dos limites de combustível e impressão e quanto custa cada entrega de cada vereador. Dados de <span id="upd"></span>.</p>
+<p class="q">Cada real que a Câmara gasta saiu do bolso de quem mora em Jacareí.</p>
+</section></header>
+<main class="band">
+
+<section class="blk" id="total">
+<h2>Custo total da Câmara</h2>
+<p class="sub">Tudo o que a Câmara pagou desde o início da legislatura: subsídios, salários, aposentadorias, contratos e equipamentos. Fonte: portal da transparência do município (SIAP), entidade Câmara.</p>
+<div class="filters"><label class="f">Até <select id="ate" aria-label="Até o mês"></select></label></div>
+<div class="hero"><span class="sub" style="margin:0">Custo total da Câmara de jan/2025 até <span id="ateTxt"></span></span><div class="big" id="heroV"></div><p id="heroP"></p></div>
+<div class="kpis" id="kTot"></div>
+<div class="card"><h3 style="margin-top:0">Despesa paga por mês</h3><div class="lg" id="lgG"></div><div class="cols" id="cols" role="img" aria-label="Despesa paga por mês, por grupo"></div><div class="xl" id="xl"></div>
+<details><summary>Ver em tabela</summary><div class="wide" id="tbG"></div></details></div>
+</section>
+
+<section class="blk" id="gab">
+<h2>Quanto custa um gabinete</h2>
+<p class="sub">O grosso do custo de cada vereador é fixo: subsídio, equipe e encargos. As despesas reembolsáveis, que variam de um vereador para outro, são uma fração pequena.</p>
+<div class="kpis" id="kGab"></div>
+<p class="src" id="gabNota"></p>
+</section>
+
+<section class="blk" id="reemb">
+<h2>Despesas reembolsáveis dos gabinetes</h2>
+<p class="sub">Combustível, manutenção do carro oficial, impressões, material de escritório, telefone, diárias e atendimento aos munícipes, por vereador. Fonte: painel oficial de gastos dos vereadores publicado pela Câmara.</p>
+<div class="filters"><label class="f">Período <select id="per" aria-label="Período"><option value="all">Legislatura toda</option><option value="2025">2025</option><option value="2026">2026</option></select></label></div>
+<div class="kpis" id="kTipo"></div>
+<div class="card"><h3 style="margin-top:0">Quem gasta e com o quê</h3><div class="lg" id="lgT"></div><div class="hb" id="hbT"></div></div>
+<h3>Participação de cada vereador em cada tipo de gasto</h3>
+<p class="sub">Percentual de cada vereador no total da Câmara naquele tipo. Em negrito, quem mais pesa em cada coluna.</p>
+<div class="card wide" id="tbT"></div>
+</section>
+
+<section class="blk" id="lim">
+<h2>Uso dos limites da Portaria 57/2024</h2>
+<p class="sub">A Presidência fixou limites mensais por gabinete: <b>140 litros de combustível</b> por veículo oficial e <b>3.200 cópias e impressões</b> por equipamento, das quais no máximo <b>200 coloridas</b>. O que passa do limite é pago pelo próprio vereador. Não há limite em reais para telefone, material ou manutenção.</p>
+<div class="filters"><label class="f">Mês <select id="mesL" aria-label="Mês"></select></label></div>
+<div class="card"><div class="wide" id="tbL"></div></div>
+<p class="src">A barra mostra o consumo do mês sobre o limite (o traço é 100%). Laranja a partir de 80%, vermelho acima do limite. A coluna "média" é a média mensal na legislatura.</p>
+</section>
+
+<section class="blk" id="ent">
+<h2>Custo por entrega de cada vereador</h2>
+<p class="sub">Duas contas lado a lado: a proposta original (custo do gabinete dividido por projetos positivos, indicações e presença) e uma versão ajustada, com pesos que você pode mudar. A classificação de projetos positivos e negativos vem da tela "Projetos pela ótica liberal".</p>
+<div class="anl" id="anl"></div>
+<h3>Pesos da conta ajustada</h3>
+<div class="filters" id="pesos"></div>
+<div class="card wide" id="tbE"></div>
+<p class="src" id="entNota"></p>
+</section>
+
+<section class="blk"><h2>Fontes e método</h2><div class="src" id="fontes"></div></section>
+</main>
+<div class="tip" id="tip" hidden></div>
+<script src="dados.js"></script>
+<script src="custos.js"></script>
+<script>
+{
+const X=window.DADOS||{nomes:{}}, C=window.CUSTOS, N=X.nomes;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=(n,d=0)=>(n??0).toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:d,minimumFractionDigits:d});
+const mi=n=>'R$ '+(n/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1,minimumFractionDigits:1})+' mi';
+const num=(n,d=0)=>(n??0).toLocaleString('pt-BR',{maximumFractionDigits:d,minimumFractionDigits:d});
+const pct=(n,d=0)=>num(n*100,d)+'%';
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const MESL=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const ml=k=>{const[a,m]=k.split('-');return MES[+m-1]+'/'+a.slice(2)};
+const mlL=k=>{const[a,m]=k.split('-');return MESL[+m-1]+' de '+a};
+const nm=v=>N[v]||v;
+document.getElementById('upd').textContent=C.atualizado.split('-').reverse().join('/');
+const CADEIRAS=13, POP=249968;
+const tip=document.getElementById('tip');
+function showTip(e,html){tip.innerHTML=html;tip.hidden=false;const r=tip.getBoundingClientRect();let x=e.clientX+14,y=e.clientY+14;if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;if(y+r.height>innerHeight-8)y=e.clientY-r.height-14;tip.style.left=x+'px';tip.style.top=y+'px'}
+function hideTip(){tip.hidden=true}
+function hover(el,fn){el.addEventListener('mousemove',e=>showTip(e,fn()));el.addEventListener('mouseleave',hideTip);el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();showTip({clientX:r.right,clientY:r.top},fn())});el.addEventListener('blur',hideTip)}
+
+/* ---------- 1. custo total ---------- */
+const GRUPOS=['Pessoal ativo e encargos','Aposentadorias e pensões','Serviços contratados e TI','Auxílios a servidores','Equipamentos e obras','Outras despesas'];
+const meses=[];const porMes={};
+for(const ano of Object.keys(C.CAM).sort())for(let m=0;m<12;m++){const k=`${ano}-${String(m+1).padStart(2,'0')}`;const o={};let t=0;for(const e of C.CAM[ano]){const v=e.pag[m]||0;o[e.g]=(o[e.g]||0)+v;t+=v}if(t>0){meses.push(k);porMes[k]={g:o,t}}}
+const selA=document.getElementById('ate');
+selA.innerHTML=meses.map(k=>`<option value="${k}">${mlL(k)}</option>`).join('');selA.value=meses[meses.length-1];
+function drawTotal(){
+  const ate=selA.value, M=meses.filter(k=>k<=ate);
+  const tot=M.reduce((s,k)=>s+porMes[k].t,0);
+  const ano=k=>M.filter(x=>x.startsWith(k)).reduce((s,x)=>s+porMes[x].t,0);
+  const n=M.length;
+  document.getElementById('ateTxt').textContent=mlL(ate);
+  document.getElementById('heroV').textContent=brl(tot);
+  document.getElementById('heroP').textContent=`${n} meses, média de ${brl(tot/n)} por mês. Valores pagos (caixa), sem o que foi só empenhado.`;
+  const prev26=(C.CAM['2026']||[]).reduce((s,e)=>s+e.prev,0), pag25=ano('2025');
+  document.getElementById('kTot').innerHTML=[
+    ['2025 (pago)',brl(pag25),`orçamento previsto ${mi((C.CAM['2025']||[]).reduce((s,e)=>s+e.prev,0))}`],
+    ['2026 até '+ml(ate>'2026'?ate:'2026-01'),brl(ano('2026')),`orçamento previsto ${mi(prev26)}`],
+    ['Por cadeira, por mês',brl(tot/n/CADEIRAS),'custo total ÷ 13 vereadores'],
+    ['Por morador, por ano',brl(tot/n*12/POP,2),'população estimada de 249.968 (IBGE 2024)'],
+  ].map(([l,v,s])=>`<div class="kpi"><span>${esc(l)}</span><div class="big">${esc(v)}</div><small>${esc(s)}</small></div>`).join('');
+  const mx=Math.max(...M.map(k=>porMes[k].t));
+  document.getElementById('lgG').innerHTML=GRUPOS.map((g,i)=>`<span><i class="sw" style="background:var(--s${i+1})"></i>${esc(g)}</span>`).join('');
+  const cols=document.getElementById('cols');
+  cols.innerHTML=M.map(k=>`<div class="col" tabindex="0" data-k="${k}" style="height:${porMes[k].t/mx*100}%">${GRUPOS.map((g,i)=>{const v=porMes[k].g[g]||0;return v>0?`<i style="height:${v/porMes[k].t*100}%;background:var(--s${i+1})"></i>`:''}).join('')}</div>`).join('');
+  for(const el of cols.children){const k=el.dataset.k;hover(el,()=>`<b>${mlL(k)}: ${brl(porMes[k].t)}</b>${GRUPOS.filter(g=>porMes[k].g[g]).map(g=>`<div class="r"><span><i class="sw" style="background:var(--s${GRUPOS.indexOf(g)+1})"></i>${esc(g)}</span><span>${brl(porMes[k].g[g])}</span></div>`).join('')}${k.endsWith('-12')?'<div class="r" style="color:var(--mut)">Dezembro inclui 13º salário</div>':''}`)}
+  document.getElementById('xl').innerHTML=M.map(k=>`<span>${ml(k)}</span>`).join('');
+  const tg={};for(const k of M)for(const g of GRUPOS)tg[g]=(tg[g]||0)+(porMes[k].g[g]||0);
+  document.getElementById('tbG').innerHTML=`<table><thead><tr><th>Mês</th>${GRUPOS.map(g=>`<th>${esc(g)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${M.map(k=>`<tr><td>${mlL(k)}</td>${GRUPOS.map(g=>`<td>${brl(porMes[k].g[g]||0)}</td>`).join('')}<td>${brl(porMes[k].t)}</td></tr>`).join('')}<tr class="tot"><td>Total</td>${GRUPOS.map(g=>`<td>${brl(tg[g])}<small>${pct(tg[g]/tot)}</small></td>`).join('')}<td>${brl(tot)}</td></tr></tbody></table>`;
+  return {tot,n};
+}
+selA.addEventListener('change',()=>{drawTotal();drawEnt()});
+
+/* ---------- 2. gabinete ---------- */
+const SUB=C.sub.mensal, CHEFE=(C.ref['CHEFE DE GABINETE PARLAMENTAR']||[8825.83])[0];
+const ASS=C.ref['ASSESSOR POLITICO']||[3363.25,5022.53,6497.29,8825.83];
+const cargos=Object.fromEntries(C.pessoal.cargos);
+const P={assessores:2,salAss:Math.round(ASS.reduce((a,b)=>a+b,0)/ASS.length*100)/100,enc:20};
+function gabMes(){return (SUB+CHEFE+P.assessores*P.salAss)*(1+P.enc/100)}
+function drawGab(){
+  document.getElementById('kGab').innerHTML=[
+    ['Subsídio do vereador',brl(SUB,2)+'/mês',`mesmo valor desde mar/2015 · ${C.sub.norma}`],
+    ['Chefe de gabinete',brl(CHEFE,2)+'/mês',`${cargos['CHEFE DE GABINETE PARLAMENTAR']||13} chefes na folha`],
+    ['Assessores políticos',`${P.assessores} × ${brl(P.salAss,2)}`,`${cargos['ASSESSOR POLITICO']||26} na folha; faixas de ${brl(ASS[0],2)} a ${brl(ASS[ASS.length-1],2)}`],
+    ['Gabinete completo (estimado)',brl(gabMes())+'/mês',`${brl(gabMes()*12)} por ano, com ${P.enc}% de encargos`],
+    ['Subsídio a partir de 2029',brl(C.sub.proxima.mensal,2)+'/mês',`+${pct(C.sub.proxima.mensal/SUB-1)} · ${C.sub.proxima.norma}`],
+  ].map(([l,v,s])=>`<div class="kpi"><span>${esc(l)}</span><div class="big" style="font-size:22px">${esc(v)}</div><small>${esc(s)}</small></div>`).join('');
+  document.getElementById('gabNota').innerHTML=`O portal publica a lista de servidores por cargo e a tabela de salários por cargo, mas não diz quanto ganha cada assessor nem em qual gabinete trabalha. Por isso o custo do gabinete é uma estimativa: subsídio + 1 chefe de gabinete + ${P.assessores} assessores com o salário médio das faixas do cargo + ${P.enc}% de encargos. Os pesos podem ser mudados lá embaixo. Ficam de fora a estrutura comum (servidores efetivos, TV Câmara, aposentadorias, contratos), que dá o "custo por cadeira" do bloco acima.`;
+}
+
+/* ---------- 3. reembolsáveis ---------- */
+const TIPOS=[['combustivel_rs','Combustível'],['impressao_colorida_rs','Impressão colorida'],['impressao_mono_rs','Impressão preto e branco'],['atendimento_municipes','Atendimento aos munícipes'],['material_escritorio','Material de escritório'],['manutencao_veiculos','Manutenção de veículos'],['diarias','Diárias de viagem'],['telefonia','Telefonia fixa']];
+const VS=Object.keys(C.G);
+const selP=document.getElementById('per');
+function idxPer(){return C.meses.map((k,i)=>[k,i]).filter(([k])=>selP.value==='all'||k.startsWith(selP.value)).map(([,i])=>i)}
+function soma(v,item,I){const a=(C.G[v]||{})[item]||[];return I.reduce((s,i)=>s+(a[i]||0),0)}
+function reemb(v,I){return TIPOS.reduce((s,[t])=>s+soma(v,t,I),0)}
+function drawReemb(){
+  const I=idxPer();
+  const totT=Object.fromEntries(TIPOS.map(([t])=>[t,VS.reduce((s,v)=>s+soma(v,t,I),0)]));
+  const tot=Object.values(totT).reduce((a,b)=>a+b,0);
+  const per=selP.value==='all'?`${ml(C.meses[0])} a ${ml(C.meses[C.meses.length-1])}`:selP.value;
+  document.getElementById('kTipo').innerHTML=`<div class="kpi"><span>Total reembolsável (${esc(per)})</span><div class="big">${brl(tot)}</div><small>${pct(tot/((meses.filter(k=>I.some(i=>C.meses[i]===k)).reduce((s,k)=>s+porMes[k].t,0))||1),1)} da despesa da Câmara no período</small></div>`+
+    TIPOS.map(([t,l],i)=>`<div class="kpi"><span><i class="sw" style="background:var(--s${i+1})"></i>${esc(l)}</span><div class="big" style="font-size:22px">${brl(totT[t])}</div><small>${pct(totT[t]/tot,1)} do total</small></div>`).join('');
+  document.getElementById('lgT').innerHTML=TIPOS.map(([,l],i)=>`<span><i class="sw" style="background:var(--s${i+1})"></i>${esc(l)}</span>`).join('');
+  const ord=VS.map(v=>[v,reemb(v,I)]).filter(([,t])=>t>0).sort((a,b)=>b[1]-a[1]);const mx=Math.max(1,...ord.map(x=>x[1]));
+  const hb=document.getElementById('hbT');
+  hb.innerHTML=ord.map(([v,t])=>`<span>${esc(nm(v))}</span><span class="stk" tabindex="0" data-v="${v}" style="width:${t/mx*100}%">${TIPOS.map(([k],i)=>{const x=soma(v,k,I);return x>0?`<i style="flex:${x} 0 0;background:var(--s${i+1})"></i>`:''}).join('')}</span><span class="n">${brl(t)}</span>`).join('');
+  for(const el of hb.querySelectorAll('.stk')){const v=el.dataset.v;hover(el,()=>`<b>${esc(nm(v))}: ${brl(reemb(v,I))}</b>${TIPOS.map(([k,l],i)=>{const x=soma(v,k,I);return x>0?`<div class="r"><span><i class="sw" style="background:var(--s${i+1})"></i>${esc(l)}</span><span>${brl(x)}</span></div>`:''}).join('')}`)}
+  const mxc=Object.fromEntries(TIPOS.map(([t])=>[t,Math.max(...VS.map(v=>soma(v,t,I)))]));
+  document.getElementById('tbT').innerHTML=`<table><thead><tr><th>Vereador</th>${TIPOS.map(([,l])=>`<th>${esc(l)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${ord.map(([v,t])=>`<tr><td>${esc(nm(v))}</td>${TIPOS.map(([k])=>{const x=soma(v,k,I);return `<td class="${x>0&&x===mxc[k]?'mx':''}">${totT[k]?pct(x/totT[k],1):'–'}<small>${brl(x)}</small></td>`}).join('')}<td class="${t===ord[0][1]?'mx':''}">${pct(t/tot,1)}<small>${brl(t)}</small></td></tr>`).join('')}<tr class="tot"><td>Câmara</td>${TIPOS.map(([k])=>`<td>100%<small>${brl(totT[k])}</small></td>`).join('')}<td>100%<small>${brl(tot)}</small></td></tr></tbody></table>`;
+}
+selP.addEventListener('change',drawReemb);
+
+/* ---------- 4. limites ---------- */
+const L=C.lim;
+const selM=document.getElementById('mesL');
+const comDado=C.meses.map((k,i)=>[k,i]).filter(([,i])=>VS.some(v=>(C.G[v].combustivel_l||[])[i]!=null));
+selM.innerHTML=comDado.map(([k,i])=>`<option value="${i}">${mlL(k)}</option>`).join('');
+selM.value=comDado[comDado.length-1][1];
+function nivel(f){return f>1?'over':f>=.8?'near':''}
+function barra(v,lim,lbl){if(v==null)return '<span class="src">sem dado</span>';const f=v/lim;return `<div class="trk ${nivel(f)}" title="${lbl}: ${num(v)} de ${num(lim)} (${pct(f)})"><i style="width:${Math.min(f,1)*100}%"></i><span class="lim"></span></div>`}
+function drawLim(){
+  const i=+selM.value;
+  const media=(v,item)=>{const a=(C.G[v][item]||[]).filter(x=>x!=null);return a.length?a.reduce((s,x)=>s+x,0)/a.length:null};
+  const impr=(v,j)=>{const m=(C.G[v].impressao_mono_qtd||[])[j],c=(C.G[v].impressao_colorida_qtd||[])[j];return m==null&&c==null?null:(m||0)+(c||0)};
+  const rows=VS.filter(v=>Object.values(C.G[v]).some(a=>a[i]!=null)).map(v=>{
+    const l=(C.G[v].combustivel_l||[])[i], im=impr(v,i), co=(C.G[v].impressao_colorida_qtd||[])[i];
+    const lm=media(v,'combustivel_l');
+    const ims=C.G[v].impressao_mono_qtd.map((_,j)=>impr(v,j)).filter(x=>x!=null), imm=ims.length?ims.reduce((a,b)=>a+b,0)/ims.length:null;
+    const acima=C.G[v].combustivel_l.filter(x=>x!=null&&x>L.combustivel_l_mes).length+ims.filter(x=>x>L.impressoes_mes).length;
+    const perto=C.G[v].combustivel_l.filter(x=>x!=null&&x>=.8*L.combustivel_l_mes&&x<=L.combustivel_l_mes).length;
+    const corAcima=(C.G[v].impressao_colorida_qtd||[]).filter(x=>x!=null&&x>L.impressoes_coloridas_mes).length;
+    return {v,l,im,co,lm,imm,acima,perto,corAcima};
+  }).sort((a,b)=>(b.l||0)/L.combustivel_l_mes-(a.l||0)/L.combustivel_l_mes);
+  const st=f=>f==null?'':f>1?'<span class="st over">acima do limite</span>':f>=.8?'<span class="st near">perto do limite</span>':'';
+  document.getElementById('tbL').innerHTML=`<table><thead><tr><th>Vereador</th><th style="min-width:150px;text-align:left">Combustível (${L.combustivel_l_mes} L)</th><th>Litros</th><th>Média</th><th style="min-width:150px;text-align:left">Impressões (${num(L.impressoes_mes)})</th><th>Cópias</th><th>Coloridas (${L.impressoes_coloridas_mes})</th><th>Média</th><th>Meses perto de 140 L</th><th>Meses acima de 200 coloridas</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(nm(r.v))} ${st(r.l==null?null:r.l/L.combustivel_l_mes)}</td><td style="text-align:left">${barra(r.l,L.combustivel_l_mes,'Combustível')}</td><td>${r.l==null?'–':num(r.l)+' L'}<small>${r.l==null?'':pct(r.l/L.combustivel_l_mes)}</small></td><td>${r.lm==null?'–':num(r.lm)+' L'}<small>${r.lm==null?'':pct(r.lm/L.combustivel_l_mes)}</small></td><td style="text-align:left">${barra(r.im,L.impressoes_mes,'Impressões')}</td><td>${r.im==null?'–':num(r.im)}<small>${r.im==null?'':pct(r.im/L.impressoes_mes)}</small></td><td>${r.co==null?'–':num(r.co)}${r.co>L.impressoes_coloridas_mes?' <span class="st over">acima</span>':''}<small>${r.co==null?'':pct(r.co/L.impressoes_coloridas_mes)}</small></td><td>${r.imm==null?'–':num(r.imm)}<small>${r.imm==null?'':pct(r.imm/L.impressoes_mes)}</small></td><td>${r.perto}${r.acima?` <span class="st over">${r.acima} acima</span>`:''}</td><td>${r.corAcima?`<span class="st over">${r.corAcima} de ${C.G[r.v].impressao_colorida_qtd.filter(x=>x!=null).length}</span>`:'0'}</td></tr>`).join('')}</tbody></table>`;
+}
+selM.addEventListener('change',drawLim);
+
+/* ---------- 5. custo por entrega ---------- */
+const R=X.R&&X.R.v?Object.fromEntries(X.R.v.map(x=>[x.id,x.c])):{};
+const nAt=(s,re)=>{const m=String(s||'').match(re);return m?+m[1]:0};
+function entregas(v){
+  const c=R[v]||{};
+  const pres=c.presenca?c.presenca[1]:'';const ses=nAt(pres,/^(\d+) de/), tot=nAt(pres,/de (\d+)/);
+  const ind=nAt(c.indicacoes&&c.indicacoes[1],/(\d+) indica/);
+  const req=nAt(c.fiscalizacao&&c.fiscalizacao[1],/(\d+) requer/), ped=nAt(c.fiscalizacao&&c.fiscalizacao[1],/(\d+) pedidos/);
+  const PL=(X.PL||[]).filter(p=>p.a.includes(v));
+  const cnt=cl=>PL.filter(p=>p.c===cl).length;
+  const sa=p=>p.sa!=null?p.sa:(p.c==='positivo'?1:p.c==='negativo'?-1:0);
+  const ePos=PL.reduce((s,p)=>s+Math.max(sa(p),0)*(p.n?W.lei:1),0), eNeg=PL.reduce((s,p)=>s+Math.max(-sa(p),0)*(p.n?W.lei:1),0);
+  return {ses,tot,ind,req,ped,pos:cnt('positivo'),neg:cnt('negativo'),leis:PL.filter(p=>p.n&&p.c!=='neutro').length,ePos,eNeg};
+}
+const W={pos:5,neg:5,lei:2,ped:1,req:0.25,ind:0.05,indCap:30};
+const WL={pos:'Ponto liberal ganho em projeto',neg:'Ponto liberal perdido em projeto',lei:'Multiplicador se virou lei',ped:'Pedido de informação',req:'Requerimento',ind:'Indicação',indCap:'Teto das indicações (pontos)'};
+document.getElementById('pesos').innerHTML=Object.keys(W).map(k=>`<label class="f">${esc(WL[k])} <input type="number" step="any" min="0" id="w_${k}" value="${W[k]}"></label>`).join('')+`<label class="f">Assessores por gabinete <input type="number" min="0" step="1" id="p_assessores" value="${P.assessores}"></label><label class="f">Salário médio do assessor <input type="number" min="0" step="any" id="p_salAss" value="${P.salAss}"></label><label class="f">Encargos (%) <input type="number" min="0" step="any" id="p_enc" value="${P.enc}"></label>`;
+for(const k of Object.keys(W))document.getElementById('w_'+k).addEventListener('input',e=>{W[k]=+e.target.value||0;drawEnt()});
+for(const k of ['assessores','salAss','enc'])document.getElementById('p_'+k).addEventListener('input',e=>{P[k]=+e.target.value||0;drawGab();drawEnt()});
+function drawEnt(){
+  const all=C.meses.map((_,i)=>i);
+  const rows=VS.map(v=>{
+    const mm=all.filter(i=>Object.values(C.G[v]).some(a=>a[i]!=null)).length;
+    const custo=mm*gabMes()+reemb(v,all);
+    const e=entregas(v);
+    const orig=e.pos+e.ind+e.ses;
+    const base=W.pos*e.ePos-W.neg*e.eNeg+W.ped*e.ped+W.req*e.req+Math.min(W.ind*e.ind,W.indCap);
+    const fp=e.tot?e.ses/e.tot:1;
+    const pts=base*fp;
+    return {v,mm,custo,e,orig,pts,fp};
+  }).sort((a,b)=>(b.pts>0?b.pts/b.custo:-1)-(a.pts>0?a.pts/a.custo:-1));
+  document.getElementById('tbE').innerHTML=`<table><thead><tr><th>Vereador</th><th>Meses</th><th>Custo do gabinete</th><th>Projetos +/−<small>saldo em eixos</small></th><th>Indicações</th><th>Fiscalização</th><th>Presença</th><th>Conta original<small>R$ por unidade</small></th><th>Pontos ajustados</th><th>Conta ajustada<small>R$ por ponto</small></th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(nm(r.v))}</td><td>${r.mm}</td><td>${brl(r.custo)}</td><td>+${r.e.pos} / −${r.e.neg}<small>eixos +${num(r.e.ePos)} / −${num(r.e.eNeg)}</small></td><td>${num(r.e.ind)}</td><td>${r.e.req} req.<small>${r.e.ped} pedidos de inf.</small></td><td>${r.e.ses}/${r.e.tot}<small>${pct(r.fp,1)}</small></td><td>${r.orig?brl(r.custo/r.orig):'–'}</td><td>${num(r.pts,1)}</td><td>${r.pts>0?brl(r.custo/r.pts):'<span class="st over">sem saldo positivo</span>'}</td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('entNota').textContent=`Custo do gabinete = meses no cargo × ${brl(gabMes())} (estimativa do bloco "Quanto custa um gabinete") + despesas reembolsáveis reais. Pontos ajustados = (pontos liberais ganhos × ${W.pos} − pontos liberais perdidos × ${W.neg}, contando cada eixo de cada projeto de autoria e multiplicando por ${W.lei} o que virou lei, + pedidos de informação × ${W.ped} + requerimentos × ${W.req} + indicações × ${W.ind}, até ${W.indCap} pontos) × presença. Indicações ainda entram todas, porque o texto de cada uma não foi classificado.`;
+}
+
+function drawAnl(){
+  document.getElementById('anl').innerHTML=`
+  <div class="card"><h3>A conta original faz sentido?</h3><ul>
+  <li><b>A ideia é boa:</b> mostrar quanto custa cada resultado é uma forma clara de comparar vereadores que custam quase o mesmo.</li>
+  <li><b>Mas soma coisas de tamanhos diferentes.</b> Um vereador tem de 89 a 1.112 indicações e de 0 a 19 projetos positivos. Somando os dois, a conta vira "custo por indicação" e premia quem protocola indicação em série, que é o ato mais barato e menos vinculante do mandato.</li>
+  <li><b>Presença não é entrega.</b> Comparecer à sessão é obrigação paga pelo subsídio. Somar sessões ao numerador dá a todos uns 78 pontos de graça. Melhor usar a presença como multiplicador: quem faltou 5% perde 5% dos pontos.</li>
+  <li><b>Faltam os negativos.</b> Pela ótica liberal, um projeto que cria gasto, cargo ou regra conta contra. Sem desconto, quem apresenta 19 bons e 24 ruins parece produtivo.</li>
+  <li><b>O custo quase não varia.</b> Subsídio e equipe são fixos; os reembolsos são 2% a 5% do gabinete. Na prática a conta ordena pelo denominador, o que é aceitável, desde que o denominador seja justo.</li></ul></div>
+  <div class="card"><h3>O que muda na conta ajustada</h3><ul>
+  <li>Cada projeto entra pelo saldo nos três eixos liberais (despesa, intervenção, regulação), de −3 a +3. Cada ponto de eixo vale ${W.pos}, e conta em dobro se o projeto virou lei. Assim uma data comemorativa (−1) pesa menos que um programa que cria gasto e regra (−2 ou −3).</li>
+  <li>Pedido de informação vale 1 ponto e requerimento 0,25: fiscalizar o Executivo é função central do vereador.</li>
+  <li>Indicação vale pouco e tem teto, até que cada uma seja classificada como positiva ou negativa.</li>
+  <li>Tudo é multiplicado pela presença.</li>
+  <li>Quem fica com saldo zero ou negativo não tem "custo por ponto": o gabinete custou e não entregou saldo positivo.</li></ul></div>
+  <div class="card"><h3>Indicação de diretoria de esportes</h3><p style="margin:0">Pedir à Prefeitura uma nova diretoria dentro da Secretaria de Esportes conta como <b>negativa</b> pela ótica liberal nos três eixos: cria estrutura e cargos (mais despesa), coloca o município num campo que clubes, academias, ligas e patrocinadores já ocupam (mais intervenção) e tende a gerar programas e regras próprios (mais regulação). Uma alternativa compatível seria pedir parcerias, cessão de espaços públicos ociosos ou incentivo a patrocínio privado, sem estrutura nova. Quando as indicações forem classificadas uma a uma, esse é o tipo que entra com sinal negativo.</p></div>`;
+}
+
+function drawFontes(){
+  document.getElementById('fontes').innerHTML=`<ul>
+  <li>Despesa da Câmara por elemento e mês, quadro de servidores e salários por cargo: <a href="https://siap.jacarei.sp.gov.br/portal-transparencia/">portal da transparência do município (SIAP)</a>, entidade "Câmara Municipal de Jacareí". Quadro de pessoal de ${esc(C.pessoal.competencia||'')}.</li>
+  <li>Gastos dos gabinetes por vereador e mês: <a href="https://www.jacarei.sp.leg.br/despesas-dos-vereadores/">painel "Gastos Vereadores Mensal"</a> da Câmara. Dados de ${ml(C.meses[0])} a ${ml(C.meses[C.meses.length-1])}; novembro de 2026 ainda não foi publicado.</li>
+  <li>Limites: <a href="${esc(L.url)}">Portaria 57/2024</a> (revogou a 96/2015, que tinha teto de R$ 350 para telefone fixo e R$ 180 para celular). Subsídio: <a href="${esc(C.sub.url)}">Resolução 751/2023</a>; próximo valor: <a href="${esc(C.sub.proxima.url)}">Resolução 757/2025</a>.</li>
+  <li>Presença, indicações, requerimentos e pedidos de informação: atas e documentos publicados pela Câmara, os mesmos do painel por vereador. Classificação liberal dos projetos: tela "Projetos pela ótica liberal".</li>
+  <li>Os limites valem por veículo e por equipamento; o painel da Câmara traz os números por gabinete, e a comparação supõe um veículo e um equipamento por gabinete.</li></ul>`;
+}
+drawTotal();drawGab();drawReemb();drawLim();drawAnl();drawEnt();drawFontes();
+}
+</script>
+</body></html>

@@ -26,7 +26,13 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por poppler-utils
       - run: pip install -r coletor/requirements.txt
       - run: python coletor/coletar.py
+      - name: Custos (painel de gastos dos gabinetes e portal SIAP)
+        continue-on-error: true
+        run: |
+          pip install playwright && python -m playwright install --with-deps chromium
+          python coletor/custos.py
       - run: python painel/gerar.py
+      - run: python painel/gerar_custos.py
       - name: Salvar dados no repositório
         run: |
           git config user.name "github-actions[bot]"
