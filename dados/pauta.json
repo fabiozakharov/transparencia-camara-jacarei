@@ -1,159 +1,123 @@
 {
- "sessao": "39ª SESSÃO ORDINÁRIA | Dia 02 de dezembro de 2026 (quarta-feira)",
- "url": "https://www.jacarei.sp.leg.br/ordem-do-dia/ordem-do-dia-02-12-2026/",
- "data": "20261202",
- "proxima": "40ª SESSÃO ORDINÁRIA | Dia 10 de dezembro de 2026 (quinta-feira) | EM BREVE",
+ "sessao": "40ª SESSÃO ORDINÁRIA | Dia 10 de dezembro de 2026 (quinta-feira)",
+ "url": "https://www.jacarei.sp.leg.br/ordem-do-dia/ordem-do-dia-10-12-2026/",
+ "data": "20261210",
+ "proxima": null,
  "itens": [
   {
-   "titulo": "Discussão única do PLL nº 74/2026",
-   "projeto": "PLL 074/2026",
-   "autoria": "Vereadora Maria Amélia.",
-   "assunto": "Dispõe sobre a denominação da Rua Quatro, localizada no bairro Itapeva – Parque Vale dos Lagos, na cidade de Jacareí/SP, como RUA JOÃO LUIZ LANDIN CASSAL.",
+   "titulo": "Discussão única do PLL nº 67/2026",
+   "projeto": "PLL 067/2026",
+   "autoria": "Vereador Valmir do Parque Meia Lua.",
+   "assunto": "Altera a Lei nº 6.777, de 10 de outubro de 2025, para estender a abrangência das ações do Programa Agente de Trânsito Mirim.",
    "documentos": [
     {
      "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-074.2026-02_parecer-jur-Amelia-Dispoe-sobre-a-denominacao-da-Rua-Quatro.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-067.2026-02_parecer-jur-Valmir-Altera-a-Lei-6.777-Programa-Ag.-de-Transito-Mirim.pdf"
     },
     {
      "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-074.2026-03_parecer-C1.3-Amelia-Dispoe-sobre-a-denominacao-da-Rua-Quatro-1.pdf"
-    },
-    {
-     "rotulo": "Relatório de Votação dos Projetos (Aprovado)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Boletim-PLL-no-74.2026-1.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-067.2026-03_parecer-c1.4-Valmir-Altera-a-Lei-6.777-Programa-Ag.-de-Transito-Mirim.pdf"
     }
    ]
   },
   {
-   "titulo": "Discussão única do PLL nº 77/2026",
-   "projeto": "PLL 077/2026",
-   "autoria": "Vereador Jean Araújo.",
-   "assunto": "Dispõe sobre a instalação e a adequação de trocadores infantis em espaços reservados nos estabelecimentos de uso coletivo no Município de Jacareí, para assegurar a privacidade das crianças e de seus responsáveis, e dá outras providências.",
-   "documentos": [
-    {
-     "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-077.2026-02_parecer-jur-Jean-Dispoe-sobre-a-instalacao-e-a-adequacao-de-trocadores-infantis.pdf"
-    },
-    {
-     "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-077.2026-03_parecer-c1.5.7.10-Jean-Dispoe-sobre-a-instalacao-e-a-adequacao-de-trocadores-infantis.pdf"
-    },
-    {
-     "rotulo": "Relatório de Votação dos Projetos (Retirado)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Ordem-do-Dia-Resultados.pdf"
-    }
-   ]
-  },
-  {
-   "titulo": "Discussão única do PLL nº 72/2026",
-   "projeto": "PLL 072/2026",
-   "autoria": "Vereador Juex Almeida. Assunto do Substitutivo: Institui diretrizes para a integração tecnológica e o compartilhamento de imagens e registros dos sistemas municipais de videomonitoramento com os órgão",
-   "assunto": "",
-   "documentos": [
-    {
-     "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-072.2026-02_parecer-jur-Juex-Compartilhamento-de-dados-e-acesso.pdf"
-    },
-    {
-     "rotulo": "Substitutivo",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-072.2026-03_-substitutivo-01-Juex-Compartilhamento-de-dados-e-acesso.pdf"
-    },
-    {
-     "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-072.2026-04_parecer-jur-substitutivo-01-Juex-Compartilhamento-de-dados-e-acesso.pdf"
-    },
-    {
-     "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-072.2026-05_parecer-C1.8-substitutivo-01-Juex-Compartilhamento-de-dados-e-acesso-1.pdf"
-    },
-    {
-     "rotulo": "Relatório de Votação dos Projetos (Aprovado)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Boletim-PLL-no-72.2026-1.pdf"
-    }
-   ]
-  },
-  {
-   "titulo": "Segunda discussão do PLCE nº 2/2026",
-   "projeto": "PLCE 002/2026",
+   "titulo": "Discussão única do PLE nº 35/2026",
+   "projeto": "PLE 035/2026",
    "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
-   "assunto": "Institui a Política Municipal de Valorização da Paisagem Urbana – Cidade Limpa; revoga dispositivos da Lei Complementar n° 68, de 17 de dezembro de 2008, e dá outras providências.",
+   "assunto": "Altera a Lei n° 6.849, de 28 de maio de 2026, que restabelece e prorroga a vigência do Plano Municipal de Educação, aprovado pela Lei Municipal n° 5.954, de 14 de agosto de 2015.",
    "documentos": [
     {
      "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-02_parecer-jur-Prefeito-Politica-Municipal-de-Valorizacao-da-Paisagem-Urbana-1.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-035.2026-02_parecer-jur-Prefeito-vigencia-plano-de-educacao.pdf"
     },
     {
      "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-03_parecer-C1.3.6-Prefeito-Politica-Municipal-de-Valorizacao-da-Paisagem-Urbana-1.pdf"
-    },
-    {
-     "rotulo": "Emenda nº 01",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-05_em01-Prefeito-Politica-Municipal-de-Valorizacao-d-1.pdf"
-    },
-    {
-     "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-06_parecer-jur-em01-Prefeito-Politica-Municipal-de-V-1.pdf"
-    },
-    {
-     "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-07_parecer-C1.3.6-em01-Prefeito-Politica-Municipal-de-Valorizacao-da-Paisagem-Urbana.pdf"
-    },
-    {
-     "rotulo": "Despacho (Emenda nº 01)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-08_despacho-em01-Prefeito-Politica-Municipal-de-Valorizacao-da-Paisagem-Urbana-1.pdf"
-    },
-    {
-     "rotulo": "1ª Discussão (Votação)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLCE-002.2026-09_1adiscussao-Prefeito-Politica-Municipal-de-Valorizacao-da-Paisagem-Urbana.pdf"
-    },
-    {
-     "rotulo": "Relatório de Votação dos Projetos (Aprovado)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Boletim-PLCE-no-2.2026-1.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-035.2026-03_parecer-c1.4-Prefeito-vigencia-plano-de-educacao-1.pdf"
     }
    ]
   },
   {
-   "titulo": "Discussão única do PLE nº 29/2026",
-   "projeto": "PLE 029/2026",
+   "titulo": "Discussão única do PLE nº 36/2026",
+   "projeto": "PLE 036/2026",
    "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
-   "assunto": "Regulamenta o instrumento urbanístico da outorga onerosa do direito de construir, e o incentivo à fachada ativa no Município de Jacareí, nos termos da Lei Complementar n° 126, de 30 de abril de 2025, institui o Banco Municipal de Projetos e dá outras providências.",
+   "assunto": "Dispõe sobre a concessão de auxílio financeiro, no âmbito do Programa de Auxílio ao Transporte Estudantil – PROTEU, para custeio de despesas com transporte aos estudantes de cursos superiores e de cursos técnicos de nível médio, residentes no Município de Jacareí, e dá outras providências.",
    "documentos": [
     {
      "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-029.2026-02_parecer-jur-Prefeito-Regulamenta-o-instrumento-urbanistico.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-036.2026-02_parecer-jur-Prefeito-programa-de-auxilio-estudantil-PROTEU.pdf"
     },
     {
      "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-029.2026-03_parecer-c1.3-Prefeito-Regulamenta-o-instrumento-urbanistico.pdf"
-    },
-    {
-     "rotulo": "Relatório de Votação dos Projetos (Aprovado)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Boletim-PLE-no-29.2026-1.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-036.2026-03_parecer-c1.2.4-Prefeito-programa-de-auxilio-estudantil-PROTEU.pdf"
     }
    ]
   },
   {
-   "titulo": "Discussão única do PLE nº 34/2026",
-   "projeto": "PLE 034/2026",
+   "titulo": "Discussão única do PLE nº 37/2026",
+   "projeto": "PLE 037/2026",
    "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
-   "assunto": "Altera a Lei nº 5.806, de 03 de dezembro de 2013, que institui o Serviço de Regulação de Jacareí e dá outras providências.",
+   "assunto": "Altera a estrutura administrativa do Poder Executivo e dá outras providências.",
    "documentos": [
     {
      "rotulo": "Parecer Jurídico",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-034.2026-02_parecer-jur-Prefeito-Altera-a-Lei-no-5.806-1.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-037.2026-02_parecer-jur-Prefeito-Altera-a-estrutura-administrativa-do-Poder-Executivo.pdf"
     },
     {
      "rotulo": "Parecer das Comissões",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-034.2026-03_parecer-c1.2.3-Prefeito-Altera-a-Lei-no-5.806-1.pdf"
-    },
-    {
-     "rotulo": "Relatório de Votação dos Projetos (Aprovado)",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Boletim-PLE-no-34.2026-1.pdf"
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-037.2026-03_parecer-c1.2-Prefeito-Altera-a-estrutura-administrativa-do-Poder-Executivo.pdf"
     }
    ]
   },
   {
-   "titulo": "Primeira discussão do PLE nº 27/2026",
+   "titulo": "Discussão única do PLE nº 38/2026",
+   "projeto": "PLE 038/2026",
+   "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
+   "assunto": "Dispõe sobre o Plano Municipal de Cultura de Jacareí para o decênio 2027-2036.",
+   "documentos": [
+    {
+     "rotulo": "Parecer Jurídico",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-038.2026-02_parecer-jur-Prefeito-Dispoe-sobre-o-plano-de-Cultura-2027-20236.pdf"
+    },
+    {
+     "rotulo": "Parecer das Comissões",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-038.2026-03_parecer-c1.4-Prefeito-Dispoe-sobre-o-plano-de-Cultura-2027-20236.pdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Discussão única do PLE nº 39/2026",
+   "projeto": "PLE 039/2026",
+   "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
+   "assunto": "Altera a Lei Municipal nº 5.736, de 06 de dezembro de 2012, que institui o Conselho Municipal de Política Cultural.",
+   "documentos": [
+    {
+     "rotulo": "Parecer Jurídico",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-039.2026-02_parecer-jur-Prefeito-altera-lei-5736-conselho-de-politica-cultural.pdf"
+    },
+    {
+     "rotulo": "Parecer das Comissões",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-039.2026-03_parecer-c1.4-Prefeito-altera-lei-5736-conselho-de-politica-cultural.pdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Discussão única do PLE nº 40/2026",
+   "projeto": "PLE 040/2026",
+   "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
+   "assunto": "Dispõe sobre a caracterização do devedor contumaz no âmbito do Município de Jacareí, institui o Regime Especial de Acompanhamento Fiscal e o Programa Municipal de Estímulo à Conformidade Tributária, em conformidade com a Lei Complementar Federal nº 225, de 8 de janeiro de 2026, e dá outras providências.",
+   "documentos": [
+    {
+     "rotulo": "Parecer Jurídico",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-02_parecer-jur-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
+    },
+    {
+     "rotulo": "Parecer das Comissões",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-03_parecer-c1.2.7-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Segunda discussão do PLE nº 27/2026",
    "projeto": "PLE 027/2026",
    "autoria": "Prefeito Municipal Celso Florêncio de Souza.",
    "assunto": "Estima a receita e fixa a despesa do Município de Jacareí para o exercício de 2027. Mensagem Modificativa |",
@@ -183,12 +147,12 @@
      "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLE-027.2026-07_emenda-01-Prefeito-LOA.pdf"
     },
     {
-     "rotulo": "Relatório de Votação dos Projetos (Aprovado)",
+     "rotulo": "Boletim de Votação (1ª Discussão)",
      "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/39a-SO-02.12.2026-Boletim-PLE-no-27.2026-1.pdf"
     },
     {
-     "rotulo": "8. Votação Secreta do PDL nº 12/2026 – Projeto de Decreto Legislativo",
-     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PDL-012.2026-01_projeto-Daniel-Concede-Titulo-de-Cidadania.pdf"
+     "rotulo": "Emenda nº 02 a 14",
+     "url": "http://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-09_em02-a-em14-Prefeito-LOA-1.pdf"
     }
    ]
   }
