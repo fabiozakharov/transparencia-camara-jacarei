@@ -1,25 +1,25 @@
 {
  "por_vereador": {
   "paulinho-do-esporte": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "daniel-mariano": {
-   "sessoes": 78,
-   "presencas": 76,
+   "sessoes": 79,
+   "presencas": 77,
    "faltas": 2,
    "datas_faltas": [
     "2026-04-01",
     "2026-11-03"
    ],
-   "percentual_presenca": 97.4
+   "percentual_presenca": 97.5
   },
   "maria-amelia": {
-   "sessoes": 78,
-   "presencas": 74,
+   "sessoes": 79,
+   "presencas": 75,
    "faltas": 4,
    "datas_faltas": [
     "2025-04-16",
@@ -30,8 +30,8 @@
    "percentual_presenca": 94.9
   },
   "jean-araujo": {
-   "sessoes": 78,
-   "presencas": 77,
+   "sessoes": 79,
+   "presencas": 78,
    "faltas": 1,
    "datas_faltas": [
     "2026-10-07"
@@ -39,70 +39,72 @@
    "percentual_presenca": 98.7
   },
   "gabriel-belem": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "juex-almeida": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "luis-flavio": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "marcelo-dantas": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "netho-alves": {
-   "sessoes": 78,
+   "sessoes": 79,
    "presencas": 78,
-   "faltas": 0,
-   "datas_faltas": [],
-   "percentual_presenca": 100.0
+   "faltas": 1,
+   "datas_faltas": [
+    "2026-12-02"
+   ],
+   "percentual_presenca": 98.7
   },
   "paulinho-dos-condutores": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "rogerio-timoteo": {
-   "sessoes": 39,
-   "presencas": 39,
+   "sessoes": 40,
+   "presencas": 40,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "siufarne": {
-   "sessoes": 78,
-   "presencas": 78,
+   "sessoes": 79,
+   "presencas": 79,
    "faltas": 0,
    "datas_faltas": [],
    "percentual_presenca": 100.0
   },
   "valmir": {
-   "sessoes": 78,
-   "presencas": 76,
+   "sessoes": 79,
+   "presencas": 77,
    "faltas": 2,
    "datas_faltas": [
     "2026-04-01",
     "2026-04-08"
    ],
-   "percentual_presenca": 97.4
+   "percentual_presenca": 97.5
   },
   "hernani-barreto": {
    "sessoes": 39,
@@ -1936,6 +1938,30 @@
    "observacoes": [],
    "ausentes": [
     "maria-amelia"
+   ]
+  },
+  "2026-12-02-SO39": {
+   "tipo": "ordinaria",
+   "numero": 39,
+   "data": "2026-12-02",
+   "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/Ata-da-39a-SO-02.12.2026.docx",
+   "presentes": [
+    "daniel-mariano",
+    "gabriel-belem",
+    "jean-araujo",
+    "juex-almeida",
+    "luis-flavio",
+    "marcelo-dantas",
+    "maria-amelia",
+    "paulinho-do-esporte",
+    "paulinho-dos-condutores",
+    "rogerio-timoteo",
+    "siufarne",
+    "valmir"
+   ],
+   "observacoes": [],
+   "ausentes": [
+    "netho-alves"
    ]
   }
  }
