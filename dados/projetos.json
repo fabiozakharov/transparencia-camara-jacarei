@@ -5050,6 +5050,21 @@
     "etapa": "17 em63 a em71",
     "data": "2026-12-03",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-17_em63-a-em71-Prefeito-LOA.pdf"
+   },
+   {
+    "etapa": "19 em 112",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-19_em-112-Prefeito-LOA.pdf"
+   },
+   {
+    "etapa": "20 parecer jur em 112",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-20_parecer-jur-em-112-Prefeito-LOA.pdf"
+   },
+   {
+    "etapa": "21 arquivamento em 112",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-21_arquivamento-em-112-Prefeito-LOA.pdf"
    }
   ]
  },
@@ -6641,7 +6656,7 @@
   "autores": [
    "prefeito"
   ],
-  "assunto": "Dispõe sobre a caracterização do devedor contumaz",
+  "assunto": "Dispõe sobre a caracterização do devedor contumaz.",
   "norma": null,
   "documentos": [
    {
@@ -6663,6 +6678,26 @@
     "etapa": "03 parecer c1.2.7",
     "data": "2026-12-04",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-03_parecer-c1.2.7-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
+   },
+   {
+    "etapa": "05 em 01",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-05_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-de.pdf"
+   },
+   {
+    "etapa": "05 em 01",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-05_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-de-1.pdf"
+   },
+   {
+    "etapa": "06 parecer jur_em 01",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-06_parecer-jur_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
+   },
+   {
+    "etapa": "07 parecer C1.2.7_em 01",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-07_parecer-C1.2.7_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
    }
   ]
  },
@@ -7052,7 +7087,7 @@
    "paulinho-dos-condutores"
   ],
   "assunto": "Semana Enfrentamento Dependência Emocional",
-  "norma": null,
+  "norma": "Lei 6864",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -7083,6 +7118,11 @@
     "etapa": "03 parecer C1.8",
     "data": "2026-08-14",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLL-001.2026-03_parecer-C1.8-PCondutores-Semana-Enfrentamento-Dependência-Emocional.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6864-01_projeto-PLL-001.2026-PCondutores-Semana-Enfrentamento-Dependencia-Emocional.pdf"
    }
   ]
  },

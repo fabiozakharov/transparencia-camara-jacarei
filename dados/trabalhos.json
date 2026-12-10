@@ -5,7 +5,7 @@
    "requerimentos": 72
   },
   "2026": {
-   "requerimentos": 60,
+   "requerimentos": 65,
    "indicacoes": 56
   }
  },
@@ -16,8 +16,8 @@
    "requerimentos": 57
   },
   "2026": {
-   "requerimentos": 45,
-   "pedidos_de_informacao": 69,
+   "requerimentos": 48,
+   "pedidos_de_informacao": 71,
    "indicacoes": 190
   }
  },
@@ -69,7 +69,7 @@
   },
   "2026": {
    "requerimentos": 14,
-   "pedidos_de_informacao": 31,
+   "pedidos_de_informacao": 32,
    "indicacoes": 44
   }
  },
@@ -80,7 +80,7 @@
    "pedidos_de_informacao": 3
   },
   "2026": {
-   "requerimentos": 16,
+   "requerimentos": 17,
    "indicacoes": 13,
    "pedidos_de_informacao": 1
   }
@@ -145,7 +145,7 @@
    "indicacoes": 5
   },
   "2026": {
-   "requerimentos": 37,
+   "requerimentos": 39,
    "indicacoes": 58
   }
  },
@@ -155,7 +155,7 @@
    "requerimentos": 34
   },
   "2026": {
-   "requerimentos": 45,
+   "requerimentos": 47,
    "indicacoes": 30
   }
  },
@@ -171,7 +171,7 @@
    "requerimentos": 132
   },
   "2026": {
-   "requerimentos": 100,
+   "requerimentos": 101,
    "indicacoes": 194,
    "pedidos_de_informacao": 1
   }
