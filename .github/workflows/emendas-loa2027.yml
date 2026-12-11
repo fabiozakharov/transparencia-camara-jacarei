@@ -1,0 +1,25 @@
+name: emendas-loa2027
+on:
+  push:
+    paths: ['.github/workflows/emendas-loa2027.yml']
+permissions:
+  contents: write
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-cpyq1r}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por poppler-utils >/dev/null
+      - run: |
+          mkdir -p dados/emendas_loa2027_texto; cd dados/emendas_loa2027_texto
+          B=http://www.jacarei.sp.leg.br/wp-content/uploads/2026
+          for u in 11/PLE-027.2026-07_emenda-01-Prefeito-LOA.pdf 12/PLE-027.2026-09_em02-a-em14-Prefeito-LOA-1.pdf 12/PLE-027.2026-11_em15-a-em21-Prefeito-LOA.pdf 12/PLE-027.2026-12_em22-a-em28-Prefeito-LOA.pdf 12/PLE-027.2026-13_em29-a-em35-Prefeito-LOA.pdf 12/PLE-027.2026-14_em36-a-em42-Prefeito-LOA.pdf 12/PLE-027.2026-15_em43-a-em49-Prefeito-LOA.pdf 12/PLE-027.2026-15_em50-a-em56-Prefeito-LOA.pdf 12/PLE-027.2026-16_em57-a-em62-Prefeito-LOA.pdf 12/PLE-027.2026-17_em63-a-em71-Prefeito-LOA.pdf 12/PLE-027.2026-19_em-112-Prefeito-LOA.pdf 12/PLE-027.2026-21_arquivamento-em-112-Prefeito-LOA.pdf 12/PLE-027.2026-parecer-1.CCJ_em72-a-em111-Prefeito-LOA_115dpi_50.pdf 12/PLE-027.2026-parecer-2.CFO_em72-a-em111-Prefeito-LOA_115dpi_50.pdf 11/PLE-027.2026-05_despacho-emendas-impositivas-Prefeito-LOA.pdf; do
+            n=$(basename $u .pdf); curl -sSL -A "Mozilla/5.0" -o $n.pdf "$B/$u" || continue
+            pdftotext -layout $n.pdf $n.txt
+            if [ $(wc -w < $n.txt) -lt 200 ]; then rm -f p-*.png; pdftoppm -r 200 -png $n.pdf p; : > $n.txt; for i in p-*.png; do echo "=== $i" >> $n.txt; tesseract $i - -l por 2>/dev/null >> $n.txt; done; rm -f p-*.png; fi
+            rm $n.pdf; echo "$n $(wc -w < $n.txt)"
+          done
+      - run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add dados/emendas_loa2027_texto && git commit -qm "Texto das emendas da LOA 2027" && git push -q origin HEAD:claude/project-thread-cpyq1r
