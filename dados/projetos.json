@@ -1531,6 +1531,24 @@
    }
   ]
  },
+ "PLCL 002/2026": {
+  "tipo": "PLCL",
+  "numero": 2,
+  "ano": 2026,
+  "autoria_texto": "PCondutores",
+  "autores": [
+   "paulinho-dos-condutores"
+  ],
+  "assunto": "Altera o art. 48 da Lei Compl…",
+  "norma": null,
+  "documentos": [
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-11",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLCL-002.2026-01_projeto-PCondutores-Altera-o-art.-48-da-Lei-Compl.pdf"
+   }
+  ]
+ },
  "PLE 001/2025": {
   "tipo": "PLE",
   "numero": 1,
@@ -4928,7 +4946,7 @@
   "autores": [
    "prefeito"
   ],
-  "assunto": "LOA_144dpi_20%",
+  "assunto": "Prefeito – LOA_115dpi_50%",
   "norma": null,
   "documentos": [
    {
@@ -5050,6 +5068,31 @@
     "etapa": "17 em63 a em71",
     "data": "2026-12-03",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-17_em63-a-em71-Prefeito-LOA.pdf"
+   },
+   {
+    "etapa": "19 em 112",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-19_em-112-Prefeito-LOA.pdf"
+   },
+   {
+    "etapa": "",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-parecer-1.CCJ_em72-a-em111-Prefeito-LOA_115dpi_50.pdf"
+   },
+   {
+    "etapa": "",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-parecer-2.CFO_em72-a-em111-Prefeito-LOA_115dpi_50.pdf"
+   },
+   {
+    "etapa": "20 parecer jur em 112",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-20_parecer-jur-em-112-Prefeito-LOA.pdf"
+   },
+   {
+    "etapa": "21 arquivamento em 112",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-027.2026-21_arquivamento-em-112-Prefeito-LOA.pdf"
    }
   ]
  },
@@ -6641,7 +6684,7 @@
   "autores": [
    "prefeito"
   ],
-  "assunto": "Dispõe sobre a caracterização do devedor contumaz",
+  "assunto": "Dispõe sobre a caracterização do devedor contumaz.",
   "norma": null,
   "documentos": [
    {
@@ -6663,6 +6706,26 @@
     "etapa": "03 parecer c1.2.7",
     "data": "2026-12-04",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-03_parecer-c1.2.7-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
+   },
+   {
+    "etapa": "05 em 01",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-05_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-de.pdf"
+   },
+   {
+    "etapa": "05 em 01",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-05_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-de-1.pdf"
+   },
+   {
+    "etapa": "06 parecer jur_em 01",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-06_parecer-jur_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
+   },
+   {
+    "etapa": "07 parecer C1.2.7_em 01",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-040.2026-07_parecer-C1.2.7_em-01-Prefeito-Dispoe-sobre-a-caracterizacao-do-devedor-contumaz.pdf"
    }
   ]
  },
@@ -7052,7 +7115,7 @@
    "paulinho-dos-condutores"
   ],
   "assunto": "Semana Enfrentamento Dependência Emocional",
-  "norma": null,
+  "norma": "Lei 6864",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -7083,6 +7146,11 @@
     "etapa": "03 parecer C1.8",
     "data": "2026-08-14",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLL-001.2026-03_parecer-C1.8-PCondutores-Semana-Enfrentamento-Dependência-Emocional.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-09",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6864-01_projeto-PLL-001.2026-PCondutores-Semana-Enfrentamento-Dependencia-Emocional.pdf"
    }
   ]
  },
@@ -11962,7 +12030,7 @@
    "maria-amelia"
   ],
   "assunto": "Denomina Praça Prof. Said Salim",
-  "norma": null,
+  "norma": "Lei 6890",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -11993,6 +12061,11 @@
     "etapa": "03 parecer c1.3",
     "data": "2026-11-13",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-050.2026-03_parecer-c1.3-Amelia-Denomina-Praca-Prof.-Said-Salim.pdf"
+   },
+   {
+    "etapa": "02 norma",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6890-02_norma-PLL-050.2026-Amelia-Denomina-Praca-Prof.-Said-Salim.pdf"
    }
   ]
  },
@@ -12043,7 +12116,7 @@
    "siufarne"
   ],
   "assunto": "Programa Tempo Vital",
-  "norma": null,
+  "norma": "Lei 6866",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -12084,6 +12157,11 @@
     "etapa": "04 parecer c1",
     "data": "2026-08-14",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/08/PLL-051.2026-04_parecer-c1-Siufarne-Programa-Tempo-Vital-1.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6866-01_projeto-PLL-051.2026-Siufarne-Programa-Tempo-Vital.pdf"
    }
   ]
  },
@@ -12402,7 +12480,7 @@
    "valmir"
   ],
   "assunto": "Denominação Rua Wallace Fernando Campos",
-  "norma": null,
+  "norma": "Lei 6883",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -12433,6 +12511,11 @@
     "etapa": "03 parecer c1.3",
     "data": "2026-10-16",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLL-055.2026-03_parecer-c1.3-Valmir-Denominação-Rua-Wallace-Fernando-Campos.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6883-01_projeto-PLL-055.2026-Valmir-Denominacao-Rua-Wallace-Fernando-Campos.pdf"
    }
   ]
  },
@@ -12901,8 +12984,8 @@
   "autores": [
    "siufarne"
   ],
-  "assunto": "Altera a Lei nº 6.472",
-  "norma": null,
+  "assunto": "Altera a Lei nº 6.472 dia protetor dos animais",
+  "norma": "Lei 6882",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -12983,6 +13066,11 @@
     "etapa": "09 paracer c1.6 E01",
     "data": "2026-10-15",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLL-060.2026-09_paracer-c1.6-E01-Siufarne-Altera-a-Lei-nº-6.472-1.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6882-01_projeto-PLL-060.2026-Siufarne-Altera-a-Lei-no-6.472-dia-protetor-dos-animais.pdf"
    }
   ]
  },
@@ -13185,7 +13273,7 @@
    "jean-araujo"
   ],
   "assunto": "Dispõe sobre denominação de rua",
-  "norma": null,
+  "norma": "Lei 6884",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -13246,6 +13334,11 @@
     "etapa": "03 parecer c1.3",
     "data": "2026-10-23",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLL-063.2026-03_parecer-c1.3-Jean-Dispoe-sobre-denominacao-de-rua-1.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6884-01_projeto-PLL-063.2026-Jean-Dispoe-sobre-denominacao-de-rua.pdf"
    }
   ]
  },
@@ -13680,7 +13773,7 @@
    "rogerio-timoteo"
   ],
   "assunto": "Utilidade Pública Anjos sem Asas",
-  "norma": null,
+  "norma": "Lei 6881",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -13711,6 +13804,11 @@
     "etapa": "03 parecer c1.4.5",
     "data": "2026-10-09",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLL-068.2026-03_parecer-c1.4.5-Rogério-Utilidade-Pública-Anjos-sem-Asas.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6881-01_projeto-PLL-068.2026-Rogerio-Utilidade-Publica-Anjos-sem-Asas.pdf"
    }
   ]
  },
@@ -13962,7 +14060,7 @@
    "valmir"
   ],
   "assunto": "programa Minutos de Segurança",
-  "norma": null,
+  "norma": "Lei 6888",
   "documentos": [
    {
     "etapa": "01 projeto",
@@ -14008,6 +14106,11 @@
     "etapa": "09 parecer c1.4 em01",
     "data": "2026-11-11",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-070.2026-09_parecer-c1.4-em01-Valmir-programa-Minutos-de-Segur.pdf"
+   },
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/LEI-6888-01_projeto-PLL-070.2026-Valmir-programa-Minutos-de-Seguranca.pdf"
    }
   ]
  },
@@ -15084,6 +15187,11 @@
     "etapa": "02 parecer jur",
     "data": "2026-12-03",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-081.2026-02_parecer-jur-PCondutores-Dispoe-sobre-a-denominacao-1.pdf"
+   },
+   {
+    "etapa": "03 parecer c1.3",
+    "data": "2026-12-10",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-081.2026-03_parecer-c1.3-PCondutores-Dispoe-sobre-a-denominaca.pdf"
    }
   ]
  },
