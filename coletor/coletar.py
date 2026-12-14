@@ -316,6 +316,12 @@ def main() -> int:
                 erros.append(f"{nome}: {erro}")
     except Exception as erro:
         erros.append(f"extras: {erro}")
+    try:
+        import ranking
+
+        salvar("ranking.json", ranking.calcular())
+    except Exception as erro:
+        erros.append(f"ranking: {erro}")
     meta["erros"] = erros
     salvar("coleta.json", meta)
     print(json.dumps(meta, ensure_ascii=False, indent=1)[:3000])
