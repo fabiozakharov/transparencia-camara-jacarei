@@ -15093,6 +15093,11 @@
     "etapa": "03 substitutivo 01",
     "data": "2026-11-26",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-078.2026-03_substitutivo-01-Amelia-Navegacao-de-pacientes-com-neoplasia-maliga-de-mama-e-colo-do-utero.pdf"
+   },
+   {
+    "etapa": "04 parecer jur substitutivo 01",
+    "data": "2026-12-15",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-078.2026-04_parecer-jur-substitutivo-01-Amelia-Navegacao-de-pa.pdf"
    }
   ]
  },
@@ -15368,6 +15373,11 @@
     "etapa": "01 projeto",
     "data": "2026-11-27",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-082.2026-01_projeto-Jean-Araujo-Acesso-aos-servicos-municipais-de-saude.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-15",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-082.2026-02_parecer-jur-Jean-Araujo-Acesso-aos-servicos-munici.pdf"
    }
   ]
  },
@@ -15414,6 +15424,11 @@
     "etapa": "",
     "data": "2026-11-27",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/11/PLL-083.2026-Paulinho-dos-Condutores-Altera-artigo-27-da-Lei-Municip.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-15",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-083.2026-02_parecer-jur-PCondutores-Altera-artigo-27-da-Lei-Mu.pdf"
    }
   ]
  },
@@ -15505,6 +15520,11 @@
     "etapa": "",
     "data": "2026-12-04",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-084.2026-Maria-Amelia-Dispoe-sobre-denominacao-da-Rua-Hum-1.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-15",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-084.2026-02_parecer-jur-Amelia-Dispoe-sobre-denominacao-da-Rua.pdf"
    }
   ]
  },
@@ -15553,6 +15573,24 @@
     "etapa": "01 projeto",
     "data": "2025-09-11",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/09/LEI-6763-01_projeto-PLL-085.2025-PCondutores-utilidade-pública-Associação-Jardim-Paraíso.pdf"
+   }
+  ]
+ },
+ "PLL 085/2026": {
+  "tipo": "PLL",
+  "numero": 85,
+  "ano": 2026,
+  "autoria_texto": "PCondutores",
+  "autores": [
+   "paulinho-dos-condutores"
+  ],
+  "assunto": "Declara de utilidade pública",
+  "norma": null,
+  "documentos": [
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-15",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-085.2026-01_projeto-PCondutores-Declara-de-utilidade-publica.pdf"
    }
   ]
  },
