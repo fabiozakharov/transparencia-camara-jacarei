@@ -15652,6 +15652,24 @@
    }
   ]
  },
+ "PLL 086/2026": {
+  "tipo": "PLL",
+  "numero": 86,
+  "ano": 2026,
+  "autoria_texto": "Juex",
+  "autores": [
+   "juex-almeida"
+  ],
+  "assunto": "Institui Política Munipal de Seguranç…",
+  "norma": null,
+  "documentos": [
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-17",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLL-086.2026-01_projeto-Juex-Institui-Politica-Munipal-de-Seguranc.pdf"
+   }
+  ]
+ },
  "PLL 087/2025": {
   "tipo": "PLL",
   "numero": 87,
