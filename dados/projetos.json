@@ -1546,6 +1546,11 @@
     "etapa": "01 projeto",
     "data": "2026-12-11",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLCL-002.2026-01_projeto-PCondutores-Altera-o-art.-48-da-Lei-Compl.pdf"
+   },
+   {
+    "etapa": "02 parecer jur",
+    "data": "2026-12-18",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLCL-002.2026-02_parecer-jur-PCondutores-Altera-o-art.-48-da-Lei-C.pdf"
    }
   ]
  },
@@ -2161,6 +2166,11 @@
     "etapa": "03 parecer C.1 e 2",
     "data": "2026-03-13",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/03/PLE-005.2026-03_parecer-C.1-e-2-Prefeito-Altera-Lei-4.540-ref.-remissão-débitos-tributários.-1.pdf"
+   },
+   {
+    "etapa": "06 substitutivo 01",
+    "data": "2026-12-18",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-005.2026-06_substitutivo-01-Prefeito-Altera-Lei-4.540-ref.-rem.pdf"
    }
   ]
  },
@@ -4474,6 +4484,11 @@
     "etapa": "03 parecer c1.23",
     "data": "2026-10-29",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/10/PLE-023.2026-03_parecer-c1.23-Prefeito-Autoriza-Poder-Executivo-desafetar-e-alienar-imoveis-municipais.pdf"
+   },
+   {
+    "etapa": "08 mensagem modificativa",
+    "data": "2026-12-18",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-023.2026-08_mensagem-modificativa-Prefeito-Autoriza-Poder-Exec.pdf"
    }
   ]
  },
@@ -6919,6 +6934,24 @@
     "etapa": "01 projeto",
     "data": "2025-11-12",
     "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2025/11/LEI-6792-01_projeto-PLE-041.2025-Prefeito-parcelamento-e-reparcelamento-de-débitos.pdf"
+   }
+  ]
+ },
+ "PLE 041/2026": {
+  "tipo": "PLE",
+  "numero": 41,
+  "ano": 2026,
+  "autoria_texto": "Prefeito",
+  "autores": [
+   "prefeito"
+  ],
+  "assunto": "Cria Polo Educacional de Jacareí…",
+  "norma": null,
+  "documentos": [
+   {
+    "etapa": "01 projeto",
+    "data": "2026-12-18",
+    "url": "https://www.jacarei.sp.leg.br/wp-content/uploads/2026/12/PLE-041.2026-01_projeto-Prefeito-Cria-Polo-Educacional-de-Jacarei.pdf"
    }
   ]
  },
