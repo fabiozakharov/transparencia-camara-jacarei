@@ -1,19 +1,6 @@
 {
- "executado_em": "2026-12-19T12:31:13+00:00",
+ "executado_em": "2026-12-20T12:33:17+00:00",
  "fonte": "https://www.jacarei.sp.leg.br",
- "trabalhos": {
-  "itens_lidos": 7734,
-  "trabalhos_unicos": 7464,
-  "autores_nao_identificados": {
-   "rodrigo": 1,
-   "sônia": 1,
-   "todos vereadores": 1,
-   "CANCELADO": 1
-  },
-  "prefixos_desconhecidos": {
-   "inc": 4
-  }
- },
  "presencas": {
   "sessoes_lidas": 80,
   "atas_sem_lista_de_presenca": [],
@@ -164,5 +151,7 @@
   "licitacoes": 123,
   "falhas": []
  },
- "erros": []
+ "erros": [
+  "trabalhos: Não foi possível acessar https://www.jacarei.sp.leg.br/wp-json/wp/v2/media"
+ ]
 }
